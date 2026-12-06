@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import { NAV, SITE } from '../lib/site';
+import { isExternal } from '../lib/external-links.mjs';
 
 interface Props {
   title?: string;
@@ -65,7 +66,11 @@ gtag('config', ${JSON.stringify(SITE.googleAnalyticsId)});`}
             {
               NAV.map((item) => (
                 <li>
-                  <a href={item.href} aria-current={item.href === path ? 'page' : undefined}>
+                  <a
+                    href={item.href}
+                    aria-current={item.href === path ? 'page' : undefined}
+                    {...(isExternal(item.href) ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+                  >
                     {item.label}
                   </a>
                 </li>
