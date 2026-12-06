@@ -20,7 +20,9 @@ Today I gave a talk at the [Local-First Conference](https://www.localfirstconf.c
 
 Here are the slides. The rest of this post walks through the problem, the design, and where I think this could go.
 
-<div class="embed"><iframe src="https://docs.google.com/presentation/d/1_6L_r7Z05f4pkxPR1vXnub1vctt6lcRzm6EUG2pRnio/embed?start=false&loop=false&delayms=3000" title="We Need to Solve Key Management! - Local-First Conference 2026" loading="lazy" allowfullscreen></iframe></div>
+<div class="embed"><iframe src="https://docs.google.com/presentation/d/1_6L_r7Z05f4pkxPR1vXnub1vctt6lcRzm6EUG2pRnio/embed?start=false&loop=false&delayms=3000" title="We Need to Solve Key Management! - Local-First Conference 2026" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
+
+[View the slides full screen](https://docs.google.com/presentation/d/1_6L_r7Z05f4pkxPR1vXnub1vctt6lcRzm6EUG2pRnio/present?usp=sharing) or [open them in Google Slides](https://docs.google.com/presentation/d/1_6L_r7Z05f4pkxPR1vXnub1vctt6lcRzm6EUG2pRnio/edit?usp=sharing).
 
 ## The problem: lose your key, lose everything
 
