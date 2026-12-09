@@ -184,6 +184,22 @@ body.no-scroll { overflow: hidden; }
   overflow: hidden;
   isolation: isolate;
 }
+/* Melt the bottom of the art into the page with soft, cloud-like puffs
+   of page colour instead of a hard edge. Sits above the art, below the text. */
+.hero::after {
+  --fade: rgba(250, 242, 234, 0);
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; z-index: -1;
+  height: clamp(50px, 5vw, 80px);
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 14% 70% at 6% 100%, var(--bg) 35%, var(--fade) 75%),
+    radial-gradient(ellipse 18% 55% at 27% 100%, var(--bg) 35%, var(--fade) 75%),
+    radial-gradient(ellipse 13% 75% at 47% 100%, var(--bg) 35%, var(--fade) 75%),
+    radial-gradient(ellipse 18% 55% at 66% 100%, var(--bg) 35%, var(--fade) 75%),
+    radial-gradient(ellipse 14% 70% at 84% 100%, var(--bg) 35%, var(--fade) 75%),
+    radial-gradient(ellipse 16% 60% at 99% 100%, var(--bg) 35%, var(--fade) 75%),
+    linear-gradient(to bottom, var(--fade) 0%, rgba(250, 242, 234, .5) 60%, var(--bg) 100%);
+}
 .hero-art {
   position: absolute; inset: 0;
   width: 100%; height: 100%;
@@ -510,6 +526,7 @@ kbd {
 
   .hero { height: auto; overflow: visible; }
   .hero-art { position: relative; height: 56vw; }
+  .hero::after { top: calc(56vw - 44px); bottom: auto; height: 44px; }
   .hero-content { padding-top: 22px; padding-bottom: 6px; display: block; }
   .hero-title { font-size: clamp(32px, 9vw, 42px); text-shadow: none; }
   .hero-tagline { margin-top: 12px; font-size: 14.5px; }

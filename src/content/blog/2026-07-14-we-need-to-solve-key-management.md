@@ -3,7 +3,7 @@ title: "Local-First Conference Talk: We Need to Solve Key Management!"
 date: "2026-07-14T09:00:00+02:00"
 permalink: "/2026/07/14/we-need-to-solve-key-management/"
 description: "We need a standard protocol for the internet that lets any OS or browser manage and recover keys with any guardian the user chooses. My talk at the Local-First Conference in Berlin introducing CoralKM, a user-friendly protocol for decentralised key recovery."
-image: "/imgs/blogs/we-need-to-solve-key-management/cover.png"
+image: "/imgs/blogs/we-need-to-solve-key-management/hero.jpg"
 categories: ["Security & Identity"]
 tags: ["local-first", "encryption", "key management", "identity"]
 venue: "Local-First Conference 2026, Berlin"
