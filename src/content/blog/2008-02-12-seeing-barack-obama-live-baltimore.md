@@ -5,13 +5,8 @@ updated: "2013-04-01T02:52:53+01:00"
 permalink: "/2008/02/12/seeing-barack-obama-live-baltimore/"
 description: "As I mentioned in a previous blog, I’ve been getting caught up in US politics the last couple of months as the primaries go on around me. Yesterday I actually had a chance to see Obama speak live in front of 17,000 people at the Baltimore Arena, 2 blocks away from where I work. The…"
 image: "/imgs/blogs/seeing-barack-obama-live-baltimore/obama_baltimore.jpg"
-categories:
-  - "blog"
-tags:
-  - "events"
-  - "obama"
-  - "politics"
-  - "US"
+categories: ["Politics & Society"]
+tags: ["obama", "us politics"]
 wpId: 74
 ---
 

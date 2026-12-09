@@ -5,15 +5,9 @@ updated: "2013-04-01T03:16:20+01:00"
 permalink: "/2007/05/09/presenting-nethope-microsoft/"
 description: "I’m here on my third day in Seattle, in the Microsoft campus in Redmond, Washington. This place is fantastic, and yesterday I swear I saw Steve Ballmer (CEO of Microsoft) walking down the corridor! We also did a tour of Microsoft’s vision for how we will work in the next 3-7 years, round table video…"
 image: "/imgs/blogs/presenting-nethope-microsoft/nethope_logo_smaller.jpg"
-categories:
-  - "blog"
-tags:
-  - "career"
-  - "events"
-  - "Microsoft"
-  - "NetHope"
-  - "NGOs"
-  - "SharePoint"
+categories: ["Social Impact", "Enterprise & Cloud"]
+tags: ["ngos", "sharepoint", "microsoft", "nethope"]
+venue: "NetHope @ Microsoft"
 wpId: 18
 ---
 

@@ -3,14 +3,10 @@ title: "Implementing revolving backups on AWS EC2"
 date: "2010-03-12T18:27:30+00:00"
 updated: "2013-05-10T19:57:52+01:00"
 permalink: "/2010/03/12/implementing-revolving-backups-aws-ec2/"
-description: "A few weeks ago we decided to switch on hourly backups on SambaJAM and I went in search of some good automation scripts to do this&#8230;I was very disappointed. Like a lot of new start-ups, we’ve been taking advantage of Amazon Web Services to host our servers and data, and if you’re building stuff in…"
+description: "A few weeks ago we decided to switch on hourly backups on SambaJAM and I went in search of some good automation scripts to do this…I was very disappointed. Like a lot of new start-ups, we’ve been taking advantage of Amazon Web Services to host our servers and data, and if you’re building stuff in…"
 image: "/imgs/blogs/implementing-revolving-backups-aws-ec2/aws_logo_rgb.png"
-categories:
-  - "blog"
-tags:
-  - "aws"
-  - "ec2"
-  - "technical"
+categories: ["Engineering"]
+tags: ["aws", "backups"]
 wpId: 349
 ---
 

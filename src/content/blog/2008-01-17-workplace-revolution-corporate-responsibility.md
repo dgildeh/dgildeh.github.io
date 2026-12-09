@@ -5,14 +5,8 @@ updated: "2013-04-01T03:03:50+01:00"
 permalink: "/2008/01/17/workplace-revolution-corporate-responsibility/"
 description: "CNN did an interesting piece this morning on how new graduates are actively looking to join companies that are green and socially responsible. This is great news, as I myself have been a volunteer on Accenture’s Accenture Development Partnerships for the past 10 months, and even better because CNN spent most of the piece talking…"
 image: "/imgs/blogs/workplace-revolution-corporate-responsibility/screen-shot-2013-04-01-at-03-01-56.png"
-categories:
-  - "blog"
-tags:
-  - "Accenture"
-  - "ADP"
-  - "career"
-  - "NGOs"
-  - "video"
+categories: ["Social Impact", "Life & Career"]
+tags: ["accenture", "ngos", "corporate responsibility"]
 wpId: 51
 ---
 

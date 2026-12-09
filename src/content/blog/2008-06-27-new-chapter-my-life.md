@@ -5,12 +5,8 @@ updated: "2013-04-01T02:33:17+01:00"
 permalink: "/2008/06/27/new-chapter-my-life/"
 description: "When I found this cartoon many years ago while bored in St. Charles training (at http://www.bigtimeconsulting.com) I kept it on my desktop for the day I would quit Accenture. Now after 3.5 years, today is my last day in Accenture, and to be honest I put the cartoon up not because I feel this was…"
 image: "/imgs/blogs/new-chapter-my-life/indenture-cartoon.jpg"
-categories:
-  - "blog"
-tags:
-  - "Accenture"
-  - "career"
-  - "sambastream"
+categories: ["Life & Career", "Startups"]
+tags: ["accenture", "sambastream"]
 wpId: 133
 ---
 

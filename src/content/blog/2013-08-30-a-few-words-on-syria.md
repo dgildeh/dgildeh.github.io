@@ -5,18 +5,12 @@ updated: "2019-04-16T23:48:54+01:00"
 permalink: "/2013/08/30/a-few-words-on-syria/"
 description: "As some people know, I’m half Syrian, and my grandma, Uncle, Aunts, and a few of my cousins all live in Damascus. My family are Christian too. I was in Damascus only 3 weeks before everything kicked off in 2011, and I was really surprised when I heard about it – on my last visit,…"
 image: "/imgs/blogs/a-few-words-on-syria/syria_grunge_flag_by_think0-d2rwit7.jpg"
-categories:
-  - "blog"
-tags:
-  - "opinion"
-  - "politics"
-  - "rant"
-  - "syria"
-  - "video"
+categories: ["Politics & Society"]
+tags: ["syria", "middle east"]
 wpId: 863
 ---
 
-As some people know, I’m half Syrian, and my grandma, Uncle, Aunts, and a few of my cousins all live in Damascus. My family are Christian too. I was in Damascus only 3 weeks before everything kicked off in 2011, and I was really surprised when I heard about it – on my last visit, Syria had really changed. Things were on the up, there were more tourists walking around, the girls were dressing less conservative, they even had a multiplex cinema playing Hollywood films, and everyone I spoke too seemed happy. In fact we were watching the protests in Egypt on BBC Worldwide and my family were almost joking that that would never happen in Syria. Famous last words…
+As some people know, I’m half Palestinian with my family forced as refugees to Syria in 1948, and my grandma, Uncle, Aunts, and a few of my cousins all live in Damascus. My family are Christian too. I was in Damascus only 3 weeks before everything kicked off in 2011, and I was really surprised when I heard about it – on my last visit, Syria had really changed. Things were on the up, there were more tourists walking around, the girls were dressing less conservative, they even had a multiplex cinema playing Hollywood films, and everyone I spoke too seemed happy. In fact we were watching the protests in Egypt on BBC Worldwide and my family were almost joking that that would never happen in Syria. Famous last words…
 
 Admittedly I only saw Damascus, and not the poorer rural areas of Syria. But it did seem odd when things kicked off, Assad was not groomed to be President like his older brother who died, in fact him and his wife met and lived in London for a while when he was studying. So although he didn’t radically shake things up when he took over, things did start to modernize slowly, the press became a little more liberal, and it was clear from my family and friends living there, things were improving, it wasn’t the same as when I went in 1997 the first time, and couldn’t even mention the president or politics to them, now they could talk openly about it and not worry about any reprise.
 

@@ -5,13 +5,8 @@ updated: "2013-04-01T01:35:29+01:00"
 permalink: "/2009/05/30/trip-seattle-and-silicon-valley/"
 description: "I’ve been away for the past 2 weeks to the states, and I’ve been away from this blog since January, too busy with my start-up SambaStream to concentrate on it properly! In case you were wondering you can read some blogs I’ve been doing for SambaStream here: http://www.sambastream.com/blog. The trip to the states was excellent!…"
 image: "/imgs/blogs/trip-seattle-and-silicon-valley/latest-176.jpg"
-categories:
-  - "blog"
-tags:
-  - "sambastream"
-  - "silicon valley"
-  - "start-up"
-  - "trips"
+categories: ["Startups"]
+tags: ["sambastream", "silicon valley"]
 wpId: 289
 ---
 

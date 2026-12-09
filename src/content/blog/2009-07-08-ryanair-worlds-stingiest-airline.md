@@ -5,11 +5,8 @@ updated: "2013-03-24T10:32:41+00:00"
 permalink: "/2009/07/08/ryanair-worlds-stingiest-airline/"
 description: "Tomorrow I’m going to Spain for a long weekend for my friends wedding in Santiago. Unfortunately, I had no choice except to fly the worlds stingiest airline, Ryanair. It seems to me that they’ve gone a step beyond what any of the other airlines are doing to save costs and make more money, by literally…"
 image: "/imgs/blogs/ryanair-worlds-stingiest-airline/ryanair.png"
-categories:
-  - "blog"
-tags:
-  - "rant"
-  - "ryanair"
+categories: ["Life & Career"]
+tags: ["travel", "customer service"]
 wpId: 305
 ---
 

@@ -5,10 +5,8 @@ updated: "2013-04-03T15:54:19+01:00"
 permalink: "/2013/04/04/living-in-the-cloud/"
 description: "Now that I’ve moved my blog to WordPress.com I’ve pretty much moved all my digital life to Software as a Service (SaaS) services. I’m living up to my title of Director of Cloud Services at Alfresco by living what I preach. It took a while to get there as some of the services are still…"
 image: "/imgs/blogs/living-in-the-cloud/cloudhouse.jpg"
-categories:
-  - "blog"
-tags:
-  - "cloud"
+categories: ["Enterprise & Cloud"]
+tags: ["cloud", "saas"]
 wpId: 572
 ---
 

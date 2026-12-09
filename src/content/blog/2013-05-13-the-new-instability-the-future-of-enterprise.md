@@ -5,18 +5,9 @@ updated: "2013-09-08T20:44:29+01:00"
 permalink: "/2013/05/13/the-new-instability-the-future-of-enterprise/"
 description: "Over Christmas, I discovered a great book recommended on Amazon by Peter Evans-Greenwood, The New Instability. The book coherently brings together a lot of areas I’m interested in, primarily how globalization and new technology are forcing Enterprises to change the way they are organized and function, into a vision of how Enterprises of the future…"
 image: "/imgs/blogs/the-new-instability-the-future-of-enterprise/img_0134.png"
-categories:
-  - "blog"
-tags:
-  - "alfresco"
-  - "business"
-  - "cloud"
-  - "enterprise"
-  - "Future of Enterprise"
-  - "presentation"
-  - "start-up"
-  - "tech"
-  - "video"
+categories: ["Enterprise & Cloud", "Startups"]
+tags: ["future of enterprise", "alfresco", "disruption"]
+venue: "Unsexy Startups, London"
 wpId: 845
 ---
 

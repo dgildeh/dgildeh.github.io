@@ -5,11 +5,8 @@ updated: "2013-04-01T02:51:39+01:00"
 permalink: "/2008/01/30/captain-abu-raed-wins-audience-award-sundance/"
 description: "One of my closest friends Phaedra, from Jordan, works as a freelance for the film industry in Jordan and has been involved in many movies that have been shot there, both Hollywood (who film most of the middle east war films there) and local. She just let me know about this really interesting film that…"
 image: "/imgs/blogs/captain-abu-raed-wins-audience-award-sundance/aburaedfilmshot.jpg"
-categories:
-  - "blog"
-tags:
-  - "films"
-  - "middle east"
+categories: ["Life & Career"]
+tags: ["films", "middle east"]
 wpId: 56
 ---
 

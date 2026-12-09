@@ -4,11 +4,8 @@ date: "2013-05-27T18:54:16+01:00"
 permalink: "/2013/05/27/how-to-install-octave-on-mountain-lion-10-8-x/"
 description: "The past few weeks I’ve been learning about learning about Machine Learning from Stanford Professor Andrew Ng on Coursera. I love how anyone can learn advanced subjects online from the worlds top professors in their field for free, but this post isn’t about the course, its a quick solution for those of you, who like…"
 image: "/imgs/blogs/how-to-install-octave-on-mountain-lion-10-8-x/octave-logo.jpeg"
-categories:
-  - "blog"
-tags:
-  - "macos"
-  - "technical"
+categories: ["Engineering"]
+tags: ["macos", "machine learning"]
 wpId: 860
 ---
 

@@ -5,12 +5,8 @@ updated: "2013-04-01T00:18:17+01:00"
 permalink: "/2011/11/22/why-politicians-shouldnt-run-our-economy/"
 description: "Yesterday I read (BBC News Article) that the UK Government is announcing a ‘great’ new program to get everyone back on the housing ladder again. This includes: Mortgages of up to 95% of the value of new homes to be offered with government underwriting part of the risk £400m public fund to help developers “unblock”…"
 image: "/imgs/blogs/why-politicians-shouldnt-run-our-economy/article-1374980-0b4c715400000578-935_468x296.jpg"
-categories:
-  - "blog"
-tags:
-  - "david cameron"
-  - "opinion"
-  - "politics"
+categories: ["Politics & Society"]
+tags: ["uk", "economics"]
 wpId: 384
 ---
 

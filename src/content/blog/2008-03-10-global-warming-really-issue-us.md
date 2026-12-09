@@ -3,13 +3,10 @@ title: "Is Global Warming Really An Issue for the US?!"
 date: "2008-03-10T13:16:00+00:00"
 updated: "2013-03-21T16:00:23+00:00"
 permalink: "/2008/03/10/global-warming-really-issue-us/"
-description: "I’m finally back in London after 2 months away in the US, albeit briefly as apparently I will need to return to Baltimore next week again&#8230;Wink So I just went downstairs in our London office for lunch in the canteen, and picked up The Guardian, not my favorite newspaper but the only one available, and…"
+description: "I’m finally back in London after 2 months away in the US, albeit briefly as apparently I will need to return to Baltimore next week again…Wink So I just went downstairs in our London office for lunch in the canteen, and picked up The Guardian, not my favorite newspaper but the only one available, and…"
 image: "/imgs/blogs/global-warming-really-issue-us/global_warming.jpg"
-categories:
-  - "blog"
-tags:
-  - "global warming"
-  - "US"
+categories: ["Politics & Society"]
+tags: ["climate change", "us politics"]
 wpId: 95
 ---
 

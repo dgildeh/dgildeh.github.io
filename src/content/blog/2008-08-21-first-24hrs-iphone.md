@@ -1,16 +1,12 @@
 ---
-title: "First 24hrs with an iPhone&#8230;"
+title: "First 24hrs with an iPhone…"
 date: "2008-08-21T21:57:10+00:00"
 updated: "2013-03-22T17:23:35+00:00"
 permalink: "/2008/08/21/first-24hrs-iphone/"
 description: "Yesterday, I walked past an O2 store that had iPhone 3Gs in stock (a rare event these days!), so on impulse, because I’d already been drawn in by their sexiness and my friends who had one couldn’t stop going on about them, I decided it was finally time to buy one. My disappointment started as…"
 image: "/imgs/blogs/first-24hrs-iphone/apple_iphone.jpg"
-categories:
-  - "blog"
-tags:
-  - "apple"
-  - "gadgets"
-  - "iphone"
+categories: ["Tech & Gadgets"]
+tags: ["apple", "iphone"]
 wpId: 206
 ---
 

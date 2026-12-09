@@ -5,13 +5,8 @@ updated: "2013-03-20T11:18:53+00:00"
 permalink: "/2007/06/03/building-wealth/"
 description: "When I was returning from the NetHope summit in Seattle, I had to stopover in Seoul airport for a few hours. After being watching all the Korean couples wearing matching track suits (so 80’s!) and remembering my fantastic experience working there 5 months earlier, I went to have a look in the terminal bookshop and…"
 image: "/imgs/blogs/building-wealth/building_wealth_bookcover.jpg"
-categories:
-  - "blog"
-tags:
-  - "books"
-  - "economics"
-  - "MBA"
-  - "MIT Sloan"
+categories: ["Life & Career"]
+tags: ["books", "economics", "mba"]
 wpId: 24
 ---
 

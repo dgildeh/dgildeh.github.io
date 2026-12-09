@@ -5,14 +5,8 @@ updated: "2013-03-20T09:55:02+00:00"
 permalink: "/2007/04/11/smoking-ban-includes-shisha/"
 description: "Finally, I have a reason to use this blog (as opposed to my personal one for friends only) for something useful, although I will be adding more geek-blogs on open source shortly, as I have been following that with great interest (especially Alfresco). Following up on my blog a few months ago (I’ve pasted it…"
 image: "/imgs/blogs/smoking-ban-includes-shisha/shisha.jpg"
-categories:
-  - "blog"
-tags:
-  - "politics"
-  - "rant"
-  - "shisha"
-  - "shisha ban"
-  - "UK"
+categories: ["Politics & Society"]
+tags: ["uk", "smoking ban"]
 wpId: 8
 ---
 

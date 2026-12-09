@@ -5,15 +5,8 @@ updated: "2013-04-01T03:12:37+01:00"
 permalink: "/2007/10/03/bangkok-life/"
 description: "For my work with Accenture Development Partnerships, I did a presentation to my group in the UK to show them life out in Bangkok, where I’ve been working for the past 7 months. The presentation went great, but unfortunately they ran out of time to show the video, so I’ve posted it up on YouTube…"
 image: "/imgs/blogs/bangkok-life/img_5727.jpg"
-categories:
-  - "blog"
-tags:
-  - "Accenture"
-  - "Bangkok"
-  - "career"
-  - "Thailand"
-  - "travelling"
-  - "video"
+categories: ["Life & Career"]
+tags: ["accenture", "travel", "thailand"]
 wpId: 31
 ---
 

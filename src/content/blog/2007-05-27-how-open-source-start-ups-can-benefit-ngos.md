@@ -5,13 +5,8 @@ updated: "2013-04-01T03:14:28+01:00"
 permalink: "/2007/05/27/how-open-source-start-ups-can-benefit-ngos/"
 description: "As mentioned in my last blog, I’ve been working in the NGO sector the past few months and also following Alfresco, the first open source Enterprise Content Management system. Through my contacts in Alfresco I’ve been talking about potential partnerships between Alfresco and the NGO sector. First of all, I have to dispel a myth,…"
 image: "/imgs/blogs/how-open-source-start-ups-can-benefit-ngos/open-source-logo.png"
-categories:
-  - "blog"
-tags:
-  - "alfresco"
-  - "ECM"
-  - "NGOs"
-  - "open source"
+categories: ["Social Impact", "Startups"]
+tags: ["ngos", "open source", "alfresco"]
 wpId: 20
 ---
 

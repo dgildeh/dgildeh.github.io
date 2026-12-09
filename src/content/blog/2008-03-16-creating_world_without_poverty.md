@@ -5,12 +5,8 @@ updated: "2013-03-21T16:00:09+00:00"
 permalink: "/2008/03/16/creating_world_without_poverty/"
 description: "A couple of months ago I picked up “Creating a World Without Poverty” by Muhammad Yunus. I knew who Muhammad Yunus was, but I’d never read a book by him. However it was the title that grabbed my attention and the overview talking about his idea for Social Businesses. And yes – it took me…"
 image: "/imgs/blogs/creating_world_without_poverty/creating_world_without_poverty.jpg"
-categories:
-  - "blog"
-tags:
-  - "books"
-  - "NGOs"
-  - "social enterprise"
+categories: ["Social Impact"]
+tags: ["books", "social enterprise"]
 wpId: 121
 ---
 

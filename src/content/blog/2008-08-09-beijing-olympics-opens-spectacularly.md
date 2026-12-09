@@ -5,13 +5,8 @@ updated: "2013-03-22T15:40:35+00:00"
 permalink: "/2008/08/09/beijing-olympics-opens-spectacularly/"
 description: "When I was a kid, I remember watching the Olympics on TV and thinking it was pretty boring. Then in 2004, I went to the Athens Olympics to visit all my friends. I think that’s when I finally got what the Olympics was all about! It was amazing! The atmosphere, the parties, produced by all…"
 image: "/imgs/blogs/beijing-olympics-opens-spectacularly/beijingolympicslogo.jpg"
-categories:
-  - "blog"
-tags:
-  - "beijing"
-  - "china"
-  - "events"
-  - "olympics"
+categories: ["Life & Career"]
+tags: ["china", "olympics"]
 wpId: 203
 ---
 

@@ -5,13 +5,8 @@ updated: "2013-03-21T15:52:39+00:00"
 permalink: "/2008/07/03/startup-business-models-rely-advertising-will-die/"
 description: "First of all I want to share this excellent book I picked up a few months ago in the airport on my way to India, “Smart Start-ups” by David Silver of the Angel capital firm Santa Fe Group. While the book is really about how the online communities we’ve seen such as MySpace and Facebook…"
 image: "/imgs/blogs/startup-business-models-rely-advertising-will-die/smart_startups_bookcover.jpg"
-categories:
-  - "blog"
-tags:
-  - "advice"
-  - "books"
-  - "start-up"
-  - "video"
+categories: ["Startups"]
+tags: ["business models", "advertising", "books"]
 wpId: 140
 ---
 

@@ -5,11 +5,8 @@ updated: "2013-04-01T02:09:21+01:00"
 permalink: "/2008/09/24/offshoring-best-practices/"
 description: "Recently I’ve met a lot of start-ups asking me about offshoring because of my freelancing model. For those of you who aren’t aware of what I do, part time I freelance for start-ups and other companies developing Drupal sites (because Drupal is amazing and can do everything!) Because I wanted to keep it part time…"
 image: "/imgs/blogs/offshoring-best-practices/india_team_and_me.jpg"
-categories:
-  - "blog"
-tags:
-  - "advice"
-  - "offshoring"
+categories: ["Startups"]
+tags: ["offshoring", "outsourcing"]
 wpId: 210
 ---
 

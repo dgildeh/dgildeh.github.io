@@ -5,13 +5,8 @@ updated: "2013-04-01T01:31:24+01:00"
 permalink: "/2009/07/21/goodby-vmware-hello-virtual-box/"
 description: "Ever since I first learnt about virtualisation and started using it on my laptop for playing around with new operating systems and development, I’ve been using VMWare. I first used the Workstation edition, but when Vista came out, it didn’t support it without buying a new copy, so I moved to the free VMWare server.…"
 image: "/imgs/blogs/goodby-vmware-hello-virtual-box/virtualbox-logo-290x300.jpg"
-categories:
-  - "blog"
-tags:
-  - "technical"
-  - "virtualbox"
-  - "virtualisation"
-  - "vmware"
+categories: ["Engineering"]
+tags: ["virtualisation"]
 wpId: 315
 ---
 

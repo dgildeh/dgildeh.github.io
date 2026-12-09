@@ -5,13 +5,8 @@ updated: "2013-04-01T01:03:20+01:00"
 permalink: "/2011/09/05/revamping-my-site-on-drupal-7/"
 description: "I finally sat down this weekend to do a full revamp of my website in preparation for some serious blogging! It only took a couple of days and it was my first chance to really get to know Drupal 7. The issue with Drupal is that is that it is quite technical, and out of…"
 image: "/imgs/blogs/revamping-my-site-on-drupal-7/drupal_branding_2012.jpg"
-categories:
-  - "blog"
-tags:
-  - "blogs"
-  - "design"
-  - "drupal"
-  - "web"
+categories: ["Engineering"]
+tags: ["drupal", "web"]
 wpId: 364
 ---
 

@@ -5,11 +5,8 @@ updated: "2013-04-01T02:48:19+01:00"
 permalink: "/2008/07/02/intelligent-spamming/"
 description: "If you’ve ever left a comment on my site, you may notice that it doesn’t appear right away. I like to approve them before they get put up for everyone to see and the main reason for that is not for flaming (I think any good blogger should be able to accept some critisim and…"
 image: "/imgs/blogs/intelligent-spamming/spambot.png"
-categories:
-  - "blog"
-tags:
-  - "rant"
-  - "web"
+categories: ["Tech & Gadgets"]
+tags: ["web", "spam"]
 wpId: 137
 ---
 

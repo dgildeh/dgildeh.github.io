@@ -5,12 +5,8 @@ updated: "2013-03-24T16:08:20+00:00"
 permalink: "/2010/04/17/wheres-our-barack-obama/"
 description: "After glazing through last nights debate and starting to get slightly political recently, I have to say I’m really disappointed with our politics in the UK. We have two main parties who constantly engage in a slagging match and the ones that annoy me the most with their petty slander are the Conservatives. Recently the…"
 image: "/imgs/blogs/wheres-our-barack-obama/billboard-poster-david-cameron.jpg"
-categories:
-  - "blog"
-tags:
-  - "david cameron"
-  - "obama"
-  - "politics"
+categories: ["Politics & Society"]
+tags: ["uk", "obama"]
 wpId: 352
 ---
 

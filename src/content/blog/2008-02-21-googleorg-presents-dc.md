@@ -5,12 +5,8 @@ updated: "2013-03-21T16:04:01+00:00"
 permalink: "/2008/02/21/googleorg-presents-dc/"
 description: "Today I came to DC on an invite from Google.org to attend a conference they were organising for NGO’s in the area. It was a great day, if anything just to see all the people I’ve been working with in the sector since I started ADP almost a year ago – NetHope, Ashoka, Red Cross.…"
 image: "/imgs/blogs/googleorg-presents-dc/google_logo.gif"
-categories:
-  - "blog"
-tags:
-  - "google"
-  - "NGOs"
-  - "social enterprise"
+categories: ["Social Impact"]
+tags: ["google", "social enterprise"]
 wpId: 79
 ---
 

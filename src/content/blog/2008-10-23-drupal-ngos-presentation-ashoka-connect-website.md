@@ -5,13 +5,9 @@ updated: "2013-03-24T04:43:13+00:00"
 permalink: "/2008/10/23/drupal-ngos-presentation-ashoka-connect-website/"
 description: "Tonight I presented at the Drupal for NGO’s event in London that I go to sometimes. Its basically an event to connect Drupal developers to NGOs so us developers can help NGO’s build sites and online applications (using Drupal of course). Obviously with my Accenture Development Partnerships background, this is of great interest to me,…"
 image: "/imgs/blogs/drupal-ngos-presentation-ashoka-connect-website/drupalforngoslogo.jpg"
-categories:
-  - "blog"
-tags:
-  - "Ashoka"
-  - "drupal"
-  - "NGOs"
-  - "presentation"
+categories: ["Social Impact", "Engineering"]
+tags: ["drupal", "ngos", "ashoka"]
+venue: "Drupal for NGOs, London"
 wpId: 238
 ---
 

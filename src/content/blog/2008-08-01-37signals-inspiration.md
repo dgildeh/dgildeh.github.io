@@ -5,11 +5,8 @@ updated: "2013-04-01T02:23:32+01:00"
 permalink: "/2008/08/01/37signals-inspiration/"
 description: "Yesterday I stumbled across “Getting Real”, a book from 37Signals, the creators of Basecamp and other small business software. You can read it online here. Its a great book, very simple and to the point and goes along very well with the presentation I put on my blog on Start-ups that rely on advertising models…"
 image: "/imgs/blogs/37signals-inspiration/37signals_logo_3852.gif"
-categories:
-  - "blog"
-tags:
-  - "37signals"
-  - "start-up"
+categories: ["Startups"]
+tags: ["37signals", "bootstrapping"]
 wpId: 187
 ---
 

@@ -5,11 +5,8 @@ updated: "2013-04-01T01:26:06+01:00"
 permalink: "/2010/01/07/very-original-idea-address-climate-change/"
 description: "I’m a big fan of TED because of the wealth or thought-provoking ideas the speakers bring to the stage. While browsing through some of their videos I found this one by David Keith: http://www.ted.com/talks/david_keith_s_surprising_ideas_on_climate_change.html In all the talk about climate change, this is one of the most original ideas I’ve heard. By using particals in…"
 image: "/imgs/blogs/very-original-idea-address-climate-change/screen-shot-2013-04-01-at-01-24-20.png"
-categories:
-  - "blog"
-tags:
-  - "global warming"
-  - "ted"
+categories: ["Politics & Society"]
+tags: ["climate change", "ted"]
 wpId: 331
 ---
 

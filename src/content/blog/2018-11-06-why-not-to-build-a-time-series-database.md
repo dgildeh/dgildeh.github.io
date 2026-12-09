@@ -5,12 +5,8 @@ updated: "2019-05-25T22:32:32+01:00"
 permalink: "/2018/11/06/why-not-to-build-a-time-series-database/"
 description: "At Outlyer, as a monitoring company, we rely on time-series databases (TSDBs) as a foundation for building a scalable and reliable monitoring solution. Over the past few years, we’ve gone through 3 iterations of our architecture as we scaled up with more metrics and more customers, and we haven’t always gotten it right. We’ve tested…"
 image: "/imgs/blogs/why-not-to-build-a-time-series-database/v2_architecture.png"
-categories:
-  - "blog"
-tags:
-  - "monitoring"
-  - "technical"
-  - "time-series-db"
+categories: ["Observability", "Engineering"]
+tags: ["time-series databases", "dataloop"]
 wpId: 959
 ---
 

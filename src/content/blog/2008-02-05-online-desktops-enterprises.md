@@ -5,14 +5,8 @@ updated: "2013-04-01T02:54:32+01:00"
 permalink: "/2008/02/05/online-desktops-enterprises/"
 description: "When I was working out in Hong Kong last October, I noticed the developer was using a desktop through his browser. I thought it was a remote desktop to his PC back at home, but it turned out that it was an online virtual desktop from Startforce.com. I signed up, and I’ve got to say…"
 image: "/imgs/blogs/online-desktops-enterprises/startforce_desktop.jpg"
-categories:
-  - "blog"
-tags:
-  - "enterprise"
-  - "online desktops"
-  - "startforce"
-  - "tech"
-  - "web"
+categories: ["Enterprise & Cloud"]
+tags: ["cloud", "web"]
 wpId: 61
 ---
 

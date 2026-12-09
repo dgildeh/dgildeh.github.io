@@ -5,11 +5,8 @@ updated: "2013-04-01T01:12:36+01:00"
 permalink: "/2010/02/08/tvcatchup-how-not-run-feedback-forum/"
 description: "A few months ago, after using what I think is a wicked service, TVCatchup.com, for 6 months, I decided to venture into their community forums and post some ideas/feedback I’d had nagging at me since using the service. It wasn’t meant to be a criticism of their service, just some innocent feedback on my thoughts…"
 image: "/imgs/blogs/tvcatchup-how-not-run-feedback-forum/tv-catchup-logo.png"
-categories:
-  - "blog"
-tags:
-  - "customer support"
-  - "tvcatchup"
+categories: ["Startups"]
+tags: ["customer service"]
 wpId: 343
 ---
 

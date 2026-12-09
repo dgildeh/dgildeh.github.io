@@ -5,8 +5,8 @@ updated: "2019-05-25T21:02:50+01:00"
 permalink: "/2018/10/17/building-a-raspberry-pi-weather-station/"
 description: "Having moved to the US two years ago, my son Tagir now has to do annual science fair projects at school, which are a great opportunity for him to learn about the scientific method and how to run experiments and analyse data. For his 7th grade project this year, as he’s super interested in electronics…"
 image: "/imgs/blogs/building-a-raspberry-pi-weather-station/sanfrancisco-fog.jpg"
-categories:
-  - "blog"
+categories: ["Engineering"]
+tags: ["raspberry pi", "iot", "python"]
 wpId: 934
 ---
 

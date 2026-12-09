@@ -5,19 +5,12 @@ updated: "2016-08-08T19:00:13+01:00"
 permalink: "/2011/08/22/circus-world-media/"
 description: "I never appreciated how much the media exaggerates things until the past few months. First it was the protests in Syria, immediately from the get go it was displayed as though a civil war was going on, with mass killings, and world leaders were condemning Assad for human rights violations. So I was immediately concerned…"
 image: "/imgs/blogs/circus-world-media/london-riots-blackberry-090811.jpg"
-categories:
-  - "blog"
-tags:
-  - "london riots"
-  - "media"
-  - "middle east"
-  - "news"
-  - "politics"
-  - "syria"
+categories: ["Politics & Society"]
+tags: ["media", "middle east", "uk"]
 wpId: 372
 ---
 
-I never appreciated how much the media exaggerates things until the past few months. First it was the protests in Syria, immediately from the get go it was displayed as though a civil war was going on, with mass killings, and world leaders were condemning Assad for human rights violations. So I was immediately concerned as half my family lives in Damascus (I’m half Syrian) and spoke with my cousins over there. One of them was more concerned about what new mobile phone she should get (I told her to get an iPhone) and the other one who lives in the UK went for 2 weeks holiday there near Homs where a lot of the trouble is, she said the streets were quieter, but other than that she didn’t really see much. And last week, my parents just got back from a weeks holiday in Damascus to see my family. My Mum said all the tourists had left, but apart from that there really wasn’t much difference over there.
+I never appreciated how much the media exaggerates things until the past few months. First it was the protests in Syria, immediately from the get go it was displayed as though a civil war was going on, with mass killings, and world leaders were condemning Assad for human rights violations. So I was immediately concerned as half my family lives in Damascus and spoke with my cousins over there. One of them was more concerned about what new mobile phone she should get (I told her to get an iPhone) and the other one who lives in the UK went for 2 weeks holiday there near Homs where a lot of the trouble is, she said the streets were quieter, but other than that she didn’t really see much. And last week, my parents just got back from a weeks holiday in Damascus to see my family. My Mum said all the tourists had left, but apart from that there really wasn’t much difference over there.
 
 Then it was the London riots, all my friends from around the world saw the streets of London on fire and people (chavs) smashing things up. Like me with Syria, they saw the whole city falling apart and were worried for everyone over here, for me and most Londoners, and I live 1mile from Hackney, we didn’t see much, within a couple of days things were back to normal and its almost forgotten.
 

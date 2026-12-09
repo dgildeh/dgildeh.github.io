@@ -5,8 +5,8 @@ updated: "2021-03-09T02:51:43+00:00"
 permalink: "/2021/03/08/running-python-opentelemetry-with-google-cloud-run/"
 description: "I’ve been playing with OpenTelemetry in my spare time because of a general interest for my current role heading up Telemetry at Netflix as it appears to be gaining traction in the industry as a standardized way of collecting traces, metrics and logs for Observability. While experimenting I also came across Google Cloud Run, which…"
 image: "/imgs/blogs/running-python-opentelemetry-with-google-cloud-run/otel-demo-successful-trace.png"
-categories:
-  - "blog"
+categories: ["Observability", "Engineering"]
+tags: ["opentelemetry", "python", "google cloud"]
 wpId: 1011
 ---
 

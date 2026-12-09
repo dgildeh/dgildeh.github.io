@@ -5,13 +5,8 @@ updated: "2013-04-01T00:22:06+01:00"
 permalink: "/2011/10/22/future-great-cloud-companies-engineers/"
 description: "I’m currently in San Fransisco stopping for a few days to meet with a bunch of companies ahead of my talk next week at Alfresco DevCon in San Diego. It’s great to be back and I’ve been meeting with loads of smart start-ups, entrepreneurs and companies that we may use or partner with for our…"
 image: "/imgs/blogs/future-great-cloud-companies-engineers/interview.jpeg"
-categories:
-  - "blog"
-tags:
-  - "business"
-  - "opinion"
-  - "silicon valley"
-  - "start-up"
+categories: ["Startups", "Enterprise & Cloud"]
+tags: ["cloud", "silicon valley", "founders"]
 wpId: 382
 ---
 

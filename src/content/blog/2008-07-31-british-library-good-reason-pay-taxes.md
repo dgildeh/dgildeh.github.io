@@ -5,11 +5,8 @@ updated: "2013-04-01T02:31:44+01:00"
 permalink: "/2008/07/31/british-library-good-reason-pay-taxes/"
 description: "Today I paid my second ever visit to the British Library in St. Pancras, but today I actually signed up! All you need is a picture ID (like drivers license) and a utility bill with your home address (like a phone bill). It takes 15 minutes to register as a reader, you get a card,…"
 image: "/imgs/blogs/british-library-good-reason-pay-taxes/british-library.jpg"
-categories:
-  - "blog"
-tags:
-  - "british library"
-  - "start-up"
+categories: ["Startups"]
+tags: ["london", "research"]
 wpId: 184
 ---
 

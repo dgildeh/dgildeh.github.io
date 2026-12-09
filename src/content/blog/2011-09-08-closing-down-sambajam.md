@@ -5,17 +5,8 @@ updated: "2013-04-01T00:58:27+01:00"
 permalink: "/2011/09/08/closing-down-sambajam/"
 description: "I finally got around to sending out the final email to all our users announcing we will be closing down SambaJAM on October 8th. It doesn’t feel as sad today, the saddest day was when our last paying customer did their final migration off SambaJAM to a new system a few days ago, which is…"
 image: "/imgs/blogs/closing-down-sambajam/sjam_logo1.png"
-categories:
-  - "blog"
-tags:
-  - "alfresco"
-  - "career"
-  - "cloud"
-  - "customer development"
-  - "ECM"
-  - "saas"
-  - "sambajam"
-  - "sambastream"
+categories: ["Startups", "Enterprise & Cloud"]
+tags: ["sambastream", "alfresco", "saas", "customer development"]
 wpId: 369
 ---
 

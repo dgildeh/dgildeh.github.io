@@ -5,12 +5,8 @@ updated: "2013-04-01T00:14:19+01:00"
 permalink: "/2012/01/29/re-death-business-founders/"
 description: "Today I rediscovered an old blog on The Death of the Business Founder by Ben Yoskovitz and as it tied in with some discussions I was having earlier this week with other start-up founders in London, I thought I’d add a few thoughts on this. I am a Technical Founder. I started programing on a…"
 image: "/imgs/blogs/re-death-business-founders/memoirs-of-an-invisible-man-a27441078.jpg"
-categories:
-  - "blog"
-tags:
-  - "founders"
-  - "opinion"
-  - "start-up"
+categories: ["Startups"]
+tags: ["founders"]
 wpId: 387
 ---
 

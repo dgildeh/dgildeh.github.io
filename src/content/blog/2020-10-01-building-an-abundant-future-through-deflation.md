@@ -5,13 +5,8 @@ updated: "2020-10-01T08:59:45+01:00"
 permalink: "/2020/10/01/building-an-abundant-future-through-deflation/"
 description: "My first personal blog in years. I actually looked back through all my posts and find it interesting how so many of my opinions have changed in the last few years doing my 2nd startup, moving to America, becoming a father. I don’t think I would write a blog praising Marget Thatcher as much today…"
 image: "/imgs/blogs/building-an-abundant-future-through-deflation/the-price-of-tomorrow.jpg"
-categories:
-  - "blog"
-tags:
-  - "ai"
-  - "deflation"
-  - "economics"
-  - "technology"
+categories: ["Politics & Society"]
+tags: ["ai", "economics", "deflation"]
 wpId: 972
 ---
 

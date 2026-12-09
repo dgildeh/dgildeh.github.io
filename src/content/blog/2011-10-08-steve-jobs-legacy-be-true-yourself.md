@@ -5,13 +5,8 @@ updated: "2013-04-01T00:06:04+01:00"
 permalink: "/2011/10/08/steve-jobs-legacy-be-true-yourself/"
 description: "I’ve spent the last couple of days reading a lot about Steve Jobs since he passed away. For someone I’ve never met I do feel sad about losing him, I wish I’d ‘made it sooner so I could rub shoulders with him in the same circles and got to know him personally to see what…"
 image: "/imgs/blogs/steve-jobs-legacy-be-true-yourself/jobs_mac.jpg"
-categories:
-  - "blog"
-tags:
-  - "apple"
-  - "news"
-  - "start-up"
-  - "steve jobs"
+categories: ["Startups"]
+tags: ["apple", "steve jobs", "founders"]
 wpId: 377
 ---
 

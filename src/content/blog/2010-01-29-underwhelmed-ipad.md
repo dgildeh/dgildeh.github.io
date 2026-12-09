@@ -5,12 +5,8 @@ updated: "2013-04-01T01:21:43+01:00"
 permalink: "/2010/01/29/underwhelmed-ipad/"
 description: "I’m currently watching Steve Job’s latest keynote speech where he’s showcasing the iPad, and I’m very underwhelmed after all the hype. It’s essentially an oversized iPhone, and while I love the iPhone, there are a few things that I don’t think will translate to a larger device like the iPad. My main concern is Apple’s…"
 image: "/imgs/blogs/underwhelmed-ipad/ipad.jpg"
-categories:
-  - "blog"
-tags:
-  - "apple"
-  - "gadgets"
-  - "ipad"
+categories: ["Tech & Gadgets"]
+tags: ["apple", "ipad"]
 wpId: 340
 ---
 

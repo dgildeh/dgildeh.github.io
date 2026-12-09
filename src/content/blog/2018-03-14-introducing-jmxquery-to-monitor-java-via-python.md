@@ -5,8 +5,8 @@ updated: "2019-05-25T21:18:45+01:00"
 permalink: "/2018/03/14/introducing-jmxquery-to-monitor-java-via-python/"
 description: "Back in December 2014, we had a team Christmas hackathon and I decided I wanted to make Java Monitoring really simple via our agent and integration plugins. At that time we were recommending new users monitor Java services using solutions like Jolokia, listed in this blog we wrote back then. It was frustrating that our…"
 image: "/imgs/blogs/introducing-jmxquery-to-monitor-java-via-python/java-header.png"
-categories:
-  - "blog"
+categories: ["Observability", "Engineering"]
+tags: ["java", "python", "jmx", "open source"]
 wpId: 953
 ---
 

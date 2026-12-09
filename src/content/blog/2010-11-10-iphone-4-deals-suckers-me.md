@@ -5,12 +5,8 @@ updated: "2013-04-01T01:09:45+01:00"
 permalink: "/2010/11/10/iphone-4-deals-suckers-me/"
 description: "After procrastinating on a phone upgrade for the past few months, I finally took the time to put together a list of all the “deals” out there for the new iPhone 4 and decide if it was worth staying with O2. Part of the reason it took so long was because I was seriously considering…"
 image: "/imgs/blogs/iphone-4-deals-suckers-me/iphone.jpg"
-categories:
-  - "blog"
-tags:
-  - "apple"
-  - "gadgets"
-  - "iphone"
+categories: ["Tech & Gadgets"]
+tags: ["apple", "iphone"]
 wpId: 357
 ---
 

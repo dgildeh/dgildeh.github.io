@@ -5,12 +5,8 @@ updated: "2013-04-01T02:02:43+01:00"
 permalink: "/2008/12/15/youtube-symphony-competition/"
 description: "Today I found out about a very interesting competition on YouTube, the YouTube Symphony Orchestra. Tan Dun, the Chinese composer who wrote the soundtrack for Crouching Tiger Hidden Dragon, has composed a piece which you can download as PDF sheet music for each instrument and then follow him online while he conducts you in a…"
 image: "/imgs/blogs/youtube-symphony-competition/you-tube-300x225.jpg"
-categories:
-  - "blog"
-tags:
-  - "events"
-  - "music"
-  - "youtube"
+categories: ["Life & Career"]
+tags: ["music", "youtube"]
 wpId: 268
 ---
 

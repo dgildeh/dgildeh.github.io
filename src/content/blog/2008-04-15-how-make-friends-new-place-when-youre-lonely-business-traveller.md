@@ -1,15 +1,12 @@
 ---
-title: "How to make friends in a new place when you’re a lonely business traveller&#8230;"
+title: "How to make friends in a new place when you’re a lonely business traveller…"
 date: "2008-04-15T17:51:45+00:00"
 updated: "2013-04-01T02:45:54+01:00"
 permalink: "/2008/04/15/how-make-friends-new-place-when-youre-lonely-business-traveller/"
 description: "After over one year travelling for my work (S. Korea, US, Thailand, Dubai, Hong Kong, US again and now India!!!) by myself I’ve got used to going to a new place with no friends or contacts and having to go out and make friends or face sitting around by myself every-night in my apartment/hotel and…"
 image: "/imgs/blogs/how-make-friends-new-place-when-youre-lonely-business-traveller/pict0047.jpg"
-categories:
-  - "blog"
-tags:
-  - "advice"
-  - "travelling"
+categories: ["Life & Career"]
+tags: ["travel"]
 wpId: 130
 ---
 

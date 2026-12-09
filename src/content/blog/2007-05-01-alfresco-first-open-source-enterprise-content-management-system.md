@@ -5,13 +5,8 @@ updated: "2013-03-20T11:08:41+00:00"
 permalink: "/2007/05/01/alfresco-first-open-source-enterprise-content-management-system/"
 description: "I’ve recently been running a vendor assessment for an NGO (Non Government Organisation, Charity) called NetHope. They are looking to build a collaboration Intranet for all their member NGO’s (there’s currently 18 of them!) to share information and documents. Obviously, I included Alfresco in the vendor assessment, and also Plone, which is heavily supported by…"
 image: "/imgs/blogs/alfresco-first-open-source-enterprise-content-management-system/alfresco_logo.gif"
-categories:
-  - "blog"
-tags:
-  - "alfresco"
-  - "ECM"
-  - "NGOs"
-  - "open source"
+categories: ["Enterprise & Cloud", "Social Impact"]
+tags: ["alfresco", "ecm", "open source", "ngos"]
 wpId: 16
 ---
 

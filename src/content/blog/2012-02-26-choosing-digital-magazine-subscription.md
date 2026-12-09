@@ -5,15 +5,8 @@ updated: "2013-04-01T00:04:01+01:00"
 permalink: "/2012/02/26/choosing-digital-magazine-subscription/"
 description: "I have a goal to replace all my books and magazines with digital copies as soon as they become available. I already have most of my paper books listed on Amazon Marketplace (you can check out my sellers profile here if you want to buy any of them, as you’ll see I have a myoptic…"
 image: "/imgs/blogs/choosing-digital-magazine-subscription/apple-newstand.png"
-categories:
-  - "blog"
-tags:
-  - "amazon"
-  - "apple"
-  - "emagazines"
-  - "kindle"
-  - "opinion"
-  - "zinio"
+categories: ["Tech & Gadgets"]
+tags: ["apple", "amazon", "kindle", "magazines"]
 wpId: 390
 ---
 

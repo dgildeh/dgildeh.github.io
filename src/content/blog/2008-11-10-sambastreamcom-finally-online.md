@@ -5,10 +5,8 @@ updated: "2013-04-01T02:00:13+01:00"
 permalink: "/2008/11/10/sambastreamcom-finally-online/"
 description: "It is with great pleasure today we finally got our site, http://www.sambastream.com up online! Small steps towards something much bigger! For those of you that don’t know, I left my job with Accenture in July to found a start-up with 2 workmates, let me take some time to introduce you to our team and what…"
 image: "/imgs/blogs/sambastreamcom-finally-online/sambastream-login-e1364777960140.png"
-categories:
-  - "blog"
-tags:
-  - "sambastream"
+categories: ["Startups"]
+tags: ["sambastream"]
 wpId: 244
 ---
 

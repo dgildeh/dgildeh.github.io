@@ -5,12 +5,8 @@ updated: "2013-03-24T07:29:40+00:00"
 permalink: "/2009/06/15/book-opened-my-eyes-four-steps-epiphany-steve-gary-blank/"
 description: "Every now and again, a book comes along and you think “WOW! I wish I’d read this before!”. This is one of those books. “The Four Steps to the Epiphany” by Steve Gary Blank. While I’ve read a lot of books about start-ups and entrepreneurship, all of them tell you pretty much the same thing,…"
 image: "/imgs/blogs/book-opened-my-eyes-four-steps-epiphany-steve-gary-blank/fourstepsepiphanycover.jpg"
-categories:
-  - "blog"
-tags:
-  - "advice"
-  - "customer development"
-  - "start-up"
+categories: ["Startups"]
+tags: ["customer development", "books"]
 wpId: 293
 ---
 

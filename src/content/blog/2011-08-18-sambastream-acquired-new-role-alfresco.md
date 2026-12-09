@@ -5,12 +5,8 @@ updated: "2013-04-01T01:07:44+01:00"
 permalink: "/2011/08/18/sambastream-acquired-new-role-alfresco/"
 description: "It’s been a very long time since I last wrote a blog, and I’ve got loads of thoughts and advice on start-ups to share after 3 years of SambaStream. A few of my start-up friends are encouraging me to share them, however I couldn’t possibly start blogging again without posting a short update on where…"
 image: "/imgs/blogs/sambastream-acquired-new-role-alfresco/sambastream_logo_black.png"
-categories:
-  - "blog"
-tags:
-  - "alfresco"
-  - "career"
-  - "sambastream"
+categories: ["Life & Career", "Startups"]
+tags: ["sambastream", "alfresco", "acquisition"]
 wpId: 362
 ---
 

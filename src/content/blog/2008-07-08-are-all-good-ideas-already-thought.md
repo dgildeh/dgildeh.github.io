@@ -5,11 +5,8 @@ updated: "2013-03-21T17:28:13+00:00"
 permalink: "/2008/07/08/are-all-good-ideas-already-thought/"
 description: "Its a fact – there are more start-ups, more investors and more entrepreneurs out there. Cheap technology, easy access to funding and a general change in our generation’s attitude to going it alone means there’s never been so much innovation happening in any point of history! I think the cheap technology has had the biggest…"
 image: "/imgs/blogs/are-all-good-ideas-already-thought/developing_new_business_ideas_bookcover.jpg"
-categories:
-  - "blog"
-tags:
-  - "books"
-  - "start-up"
+categories: ["Startups"]
+tags: ["ideas", "books"]
 wpId: 144
 ---
 

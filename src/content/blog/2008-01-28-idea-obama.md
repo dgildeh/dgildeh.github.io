@@ -5,13 +5,8 @@ updated: "2013-03-21T16:15:42+00:00"
 permalink: "/2008/01/28/idea-obama/"
 description: "Even though I am a UK citizen (or as I prefer to call myself a citizen of the world!), I, like millions of other people around the world, take an interest in US politics. The reason is pretty obvious, as Bush has shown with his devastating foreign policies, America is the only country in the…"
 image: "/imgs/blogs/idea-obama/obama08.jpg"
-categories:
-  - "blog"
-tags:
-  - "global warming"
-  - "obama"
-  - "politics"
-  - "US"
+categories: ["Politics & Society"]
+tags: ["obama", "us politics", "climate change"]
 wpId: 53
 ---
 

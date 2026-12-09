@@ -5,12 +5,8 @@ updated: "2013-04-01T18:23:52+01:00"
 permalink: "/2013/04/01/moving-blog-to-wordpress-com/"
 description: "After almost a year, I came back to add a new post on some talks I’ve been doing recently (will post next!) only to find my Drupal website, hosted at Dreamhost had been hacked for the 2nd time, and my blog was just showing a blank white page. The reason it keeps getting hacked is…"
 image: "/imgs/blogs/moving-blog-to-wordpress-com/wordpress-blogging-software-logo.png"
-categories:
-  - "blog"
-tags:
-  - "drupal"
-  - "web"
-  - "wordpress"
+categories: ["Engineering"]
+tags: ["wordpress", "drupal", "web"]
 wpId: 560
 ---
 

@@ -4,12 +4,8 @@ date: "2019-12-20T09:00:00-08:00"
 permalink: "/2019/12/20/the-need-for-autonomous-monitoring/"
 description: "Monitoring today is extremely human driven. The only thing we’ve automated with monitoring to date is the ability to watch for metrics and events and send us an alert when something goes wrong. Everything else requires a lot of manual effort from expert operators that intuitively know and understand the system being monitored."
 image: "/imgs/blogs/the-need-for-autonomous-monitoring/1984-dashboard.jpg"
-categories:
-  - "blog"
-tags:
-  - "monitoring"
-  - "observability"
-  - "machine learning"
+categories: ["Observability"]
+tags: ["monitoring", "machine learning", "zebrium"]
 ---
 
 Monitoring today is extremely human driven. The only thing we’ve automated with monitoring to date is the ability to watch for metrics and events and send us an alert when something goes wrong. Everything else required: deploying collectors, configuring dashboards and alerts, and troubleshooting and resolving incidents, requires a lot of manual effort from expert operators that intuitively know and understand the system being monitored.

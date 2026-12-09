@@ -5,12 +5,8 @@ updated: "2013-04-01T02:56:14+01:00"
 permalink: "/2008/03/07/finally-new-clear-strategy/"
 description: "This week the British government announced they were full steam ahead for building more nuclear power plants to meet the UK’s growing energy needs and reduce our CO2 impact in the world. This is after a decade of indecision! While I understand the risks inherent with nuclear reactors and nuclear waste disposal, this is long…"
 image: "/imgs/blogs/finally-new-clear-strategy/nuclear.jpg"
-categories:
-  - "blog"
-tags:
-  - "global warming"
-  - "politics"
-  - "UK"
+categories: ["Politics & Society"]
+tags: ["uk", "climate change", "energy"]
 wpId: 92
 ---
 

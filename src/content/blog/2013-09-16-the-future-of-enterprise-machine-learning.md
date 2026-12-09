@@ -5,16 +5,8 @@ updated: "2013-09-13T01:52:32+01:00"
 permalink: "/2013/09/16/the-future-of-enterprise-machine-learning/"
 description: "My last blog talked about the effect of Big Data on the future of Enterprise. When it comes to generating insights and correlations on data, a branch of Artificial Intelligence (AI), Machine Learning (ML), is a key tool in the Data Scientist’s arsenal. Machine Learning is a set of algorithms that can apply statistics on…"
 image: "/imgs/blogs/the-future-of-enterprise-machine-learning/large-icon.png"
-categories:
-  - "blog"
-tags:
-  - "business"
-  - "enterprise"
-  - "Future of Enterprise"
-  - "machine learning"
-  - "opinion"
-  - "start-up"
-  - "tech"
+categories: ["Enterprise & Cloud"]
+tags: ["future of enterprise", "machine learning"]
 wpId: 875
 ---
 

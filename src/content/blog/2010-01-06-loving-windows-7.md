@@ -5,13 +5,8 @@ updated: "2013-04-01T01:27:52+01:00"
 permalink: "/2010/01/06/loving-windows-7/"
 description: "Let’s face it, Windows Vista was a major disappointment and one I’ve been stuck with for a year and a half since it came with my Dell Laptop. Slow performance, crap security restrictions, I couldn’t wait to get rid of it and upgrade to 64-bit Windows Vista when it came out! I’m elated, but that…"
 image: "/imgs/blogs/loving-windows-7/desktop.png"
-categories:
-  - "blog"
-tags:
-  - "gadgets"
-  - "Microsoft"
-  - "OS"
-  - "windows"
+categories: ["Tech & Gadgets"]
+tags: ["microsoft", "windows"]
 wpId: 326
 ---
 

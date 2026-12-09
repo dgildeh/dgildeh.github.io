@@ -5,11 +5,8 @@ updated: "2013-03-24T19:12:03+00:00"
 permalink: "/2012/05/08/mining-sky-big-deal/"
 description: "When I was a teenager I remember lying in my grandma’s back garden in Damascus reading “Mining the Sky” by John S. Lewi for several days and since then I’ve been hooked on starting my own company to mine asteroids and the moon after making my millions in IT like Elon Musk (who’s pretty much…"
 image: "/imgs/blogs/mining-sky-big-deal/103220185.jpg"
-categories:
-  - "blog"
-tags:
-  - "space industry"
-  - "start-up"
+categories: ["Startups"]
+tags: ["space"]
 wpId: 397
 ---
 

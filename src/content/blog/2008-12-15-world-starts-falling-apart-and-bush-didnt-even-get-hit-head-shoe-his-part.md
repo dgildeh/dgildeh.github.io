@@ -5,15 +5,8 @@ updated: "2019-04-16T23:53:16+01:00"
 permalink: "/2008/12/15/world-starts-falling-apart-and-bush-didnt-even-get-hit-head-shoe-his-part/"
 description: "So much has happened in the world recently, and unfortunately the best part when George Bush got shoes thrown at him today in Iraq (see the YouTube video below) didn’t work out so well and missed his head. Bush was his usual smug self pleased to have dodged the shoes and make a joke of…"
 image: "/imgs/blogs/world-starts-falling-apart-and-bush-didnt-even-get-hit-head-shoe-his-part/bushshoe.jpg"
-categories:
-  - "blog"
-tags:
-  - "bush"
-  - "middle east"
-  - "obama"
-  - "opinion"
-  - "politics"
-  - "US"
+categories: ["Politics & Society"]
+tags: ["bush", "obama", "middle east", "us politics"]
 wpId: 264
 ---
 

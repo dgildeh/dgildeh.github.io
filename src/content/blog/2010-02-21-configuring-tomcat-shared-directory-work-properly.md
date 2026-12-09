@@ -5,11 +5,8 @@ updated: "2013-04-01T01:18:56+01:00"
 permalink: "/2010/02/21/configuring-tomcat-shared-directory-work-properly/"
 description: "I don’t usually write quick technical posts on my website, but this issue is so undocumented on the web that I wasted two days Googling only to find the issue comparing all the files on my old server to my new one. Basically, in Tomcat 6, if you want to put classes that are shared…"
 image: "/imgs/blogs/configuring-tomcat-shared-directory-work-properly/tomcat-logo.jpg"
-categories:
-  - "blog"
-tags:
-  - "technical"
-  - "tomcat"
+categories: ["Engineering"]
+tags: ["java", "tomcat"]
 wpId: 347
 ---
 

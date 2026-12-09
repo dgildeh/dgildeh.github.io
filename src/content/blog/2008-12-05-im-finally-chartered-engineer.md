@@ -5,12 +5,8 @@ updated: "2013-04-01T02:04:12+01:00"
 permalink: "/2008/12/05/im-finally-chartered-engineer/"
 description: "As a member of the Institute of Engineering and Technology I applied this year to become a Chartered Engineer (which allows me to put CEng at the end of my name). To pass I had to do a huge application form, followed by an interview, in which we spent considerable time discussing my new start-up…"
 image: "/imgs/blogs/im-finally-chartered-engineer/iet_logo.jpg"
-categories:
-  - "blog"
-tags:
-  - "career"
-  - "IET"
-  - "sambastream"
+categories: ["Life & Career"]
+tags: ["iet", "engineering"]
 wpId: 259
 ---
 

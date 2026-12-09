@@ -5,17 +5,8 @@ updated: "2013-09-08T20:45:59+01:00"
 permalink: "/2013/09/09/the-future-of-enterprise-big-data/"
 description: "This blog is a follow up to my previous blog on The New Instability and the Future of Enterprise, and was inspired by Daniel Hulme’s General Assembly class on Big Data to Big Wisdom. There’s a lot of hype at the moment about Big Data, and how it will revolutionize the Enterprise. As a result…"
 image: "/imgs/blogs/the-future-of-enterprise-big-data/big-data.jpg"
-categories:
-  - "blog"
-tags:
-  - "big data"
-  - "business"
-  - "But"
-  - "cloud"
-  - "enterprise"
-  - "Future of Enterprise"
-  - "opinion"
-  - "start-up"
+categories: ["Enterprise & Cloud"]
+tags: ["future of enterprise", "big data"]
 wpId: 866
 ---
 

@@ -5,15 +5,12 @@ updated: "2013-04-09T21:37:03+01:00"
 permalink: "/2013/04/09/why-the-world-needs-more-margaret-thatchers/"
 description: "Although I lived through the Thatcher years, I didn’t ‘live’ through the Thatcher years, I was too young to understand or remember all the things she did while in power. So my respect for her is based on what I learned about her from books, magazines and documentaries I saw when I was older. I’ll…"
 image: "/imgs/blogs/why-the-world-needs-more-margaret-thatchers/margaret-thatcher.jpg"
-categories:
-  - "blog"
-tags:
-  - "events"
-  - "opinion"
-  - "politics"
-  - "UK"
+categories: ["Politics & Society"]
+tags: ["uk"]
 wpId: 835
 ---
+
+<aside class="post-note">I wrote this in 2013, when I mostly admired Thatcher’s decisive leadership style. I’ve since come to understand how much her policies, from deregulation and privatisation to selling off social housing and breaking the unions, contributed to the wealth divide and many of the social and economic problems the UK still faces today. I’d still say strong leadership matters, but I no longer think it justifies those outcomes. I’ve left the original post below unchanged as a record of what I thought at the time.</aside>
 
 Although I lived through the Thatcher years, I didn’t ‘live’ through the Thatcher years, I was too young to understand or remember all the things she did while in power. So my respect for her is based on what I learned about her from books, magazines and documentaries I saw when I was older. I’ll admit it, I think Thatcher was a great leader, no matter what people say. Usually the best leaders are the most decisive and polarize people. I have a lot of respect and admiration for what Thatcher achieved, especially her strong leadership to do what many thought was impossible or unpopular so I was really surprised yesterday about how polarized everyone was about her death. About half the people I follow wrote praises for her life, the other half wrote a lot of negative stuff, and some people in the UK even [held parties](http://www.bbc.co.uk/news/uk-politics-22080238 "BBC News: Tony Blair: Margaret Thatcher death celebration parties in poor taste") to celebrate the fact she had died.
 

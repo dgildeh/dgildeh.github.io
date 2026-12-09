@@ -5,16 +5,8 @@ updated: "2013-09-18T05:40:46+01:00"
 permalink: "/2013/09/23/the-future-of-enterprise-artificial-intelligence/"
 description: "Artificial Intelligence (AI) is like Fusion, its always 30 years away. The dream of building computers that are as intelligent (if not more) than we are is still a long way off, but there have been some recent changes that make several experts in the field more bullish that maybe this time, it really is…"
 image: "/imgs/blogs/the-future-of-enterprise-artificial-intelligence/hal_ap-333_2.jpg"
-categories:
-  - "blog"
-tags:
-  - "artificial intelligence"
-  - "business"
-  - "cloud"
-  - "enterprise"
-  - "Future of Enterprise"
-  - "machine learning"
-  - "opinion"
+categories: ["Enterprise & Cloud"]
+tags: ["future of enterprise", "ai"]
 wpId: 889
 ---
 

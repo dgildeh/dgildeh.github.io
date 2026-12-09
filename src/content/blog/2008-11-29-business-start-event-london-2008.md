@@ -5,12 +5,8 @@ updated: "2013-04-01T01:46:21+01:00"
 permalink: "/2008/11/29/business-start-event-london-2008/"
 description: "The last couple of days I’ve been at Olympia in London for the Business Start-up event 2008. Every year thousands of people interested in or presently running a business descend on the event to see 100’s of exhibitors offering services and seminars with some well known UK entrepreneurs. I managed to pop in to see…"
 image: "/imgs/blogs/business-start-event-london-2008/levi_roots.jpg"
-categories:
-  - "blog"
-tags:
-  - "events"
-  - "sambastream"
-  - "start-up"
+categories: ["Startups"]
+tags: ["sambastream", "london"]
 wpId: 250
 ---
 

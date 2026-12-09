@@ -5,13 +5,9 @@ updated: "2016-08-08T19:02:16+01:00"
 permalink: "/2014/11/02/using-customer-development-to-get-traction-in-a-crowded-space/"
 description: "A couple of weeks ago I did a talk at Hacker News London on the Story of Dataloop.IO and how we got our initial customers and traction using Customer Development. David Gideh – Using Customer Development to get Traction in a Crowded Space from HN London on Vimeo. In this talk I share: What we…"
 image: "/imgs/blogs/using-customer-development-to-get-traction-in-a-crowded-space/custdev.png"
-categories:
-  - "blog"
-tags:
-  - "advice"
-  - "presentation"
-  - "start-up"
-  - "video"
+categories: ["Startups"]
+tags: ["customer development", "dataloop", "traction"]
+venue: "Hacker News London"
 wpId: 909
 ---
 

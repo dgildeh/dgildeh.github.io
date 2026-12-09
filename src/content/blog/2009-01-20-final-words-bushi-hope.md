@@ -1,17 +1,12 @@
 ---
-title: "Final Words on Bush&#8230;(I hope!)"
+title: "Final Words on Bush…(I hope!)"
 date: "2009-01-20T21:41:05+00:00"
 updated: "2016-08-08T18:52:53+01:00"
 permalink: "/2009/01/20/final-words-bushi-hope/"
 description: "Finally! The end of a bad chapter, and the beginning of a new Obama era! Today Barack Obama was inaugurated as the 44th president of the United States of America, and literally millions (maybe Billions), including myself, watched it on TV around the world. Obama seems to not only be hope for the people of…"
 image: "/imgs/blogs/final-words-bushi-hope/bush_obama.jpg"
-categories:
-  - "blog"
-tags:
-  - "bush"
-  - "obama"
-  - "politics"
-  - "US"
+categories: ["Politics & Society"]
+tags: ["bush", "obama", "us politics"]
 wpId: 283
 ---
 

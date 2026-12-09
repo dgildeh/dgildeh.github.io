@@ -4,11 +4,8 @@ date: "2014-10-04T15:45:33+01:00"
 permalink: "/2014/10/04/making-everything-a-pipeline-in-your-start-up/"
 description: "In the past few weeks, we closed our seed funding round at Dataloop.IO, moved to new offices, hired 2 more people and did some PR to announce our funding round. In parallel our meetup group, DevOps Exchange, has now grown to become the worlds 2nd largest DevOps meetup group and we hosted our largest event…"
 image: "/imgs/blogs/making-everything-a-pipeline-in-your-start-up/pgc_pipeline_data.jpg"
-categories:
-  - "blog"
-tags:
-  - "advice"
-  - "start-up"
+categories: ["Startups"]
+tags: ["sales", "process"]
 wpId: 905
 ---
 

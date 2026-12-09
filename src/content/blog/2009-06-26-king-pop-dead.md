@@ -1,15 +1,12 @@
 ---
-title: "The King of Pop is Dead&#8230;"
+title: "The King of Pop is Dead…"
 date: "2009-06-26T00:45:49+00:00"
 updated: "2013-04-01T01:42:15+01:00"
 permalink: "/2009/06/26/king-pop-dead/"
 description: "Sad news today, as the King of Pop, Michael Jackson, died today from a cardiac arrest. To say MJ had an impact on my life is an understatement. When I was a kid, my next door neighbour, Ann, introduced us to Michael Jackson after we saw Moonwalker in the cinema and were amazed! (In fact…"
 image: "/imgs/blogs/king-pop-dead/mj-dead.jpg"
-categories:
-  - "blog"
-tags:
-  - "events"
-  - "michael jackson"
+categories: ["Life & Career"]
+tags: ["music"]
 wpId: 301
 ---
 

@@ -5,12 +5,9 @@ updated: "2013-04-01T01:43:41+01:00"
 permalink: "/2009/05/11/drupal-marketing-google-analytics/"
 description: "Last week I did a presentation on how to use Google Analytics to improve your website’s effectiveness in marketing your product at the Drupal for Marketing conference. I used our own website, SambaStream.com as an example of how we’ve used Analytics to monitor the traffic on our site and improve our content for our SambaJAM…"
 image: "/imgs/blogs/drupal-marketing-google-analytics/drupal_branding_2012.jpg"
-categories:
-  - "blog"
-tags:
-  - "drupal"
-  - "google analytics"
-  - "presentation"
+categories: ["Engineering", "Startups"]
+tags: ["drupal", "google analytics", "marketing"]
+venue: "Drupal for Marketing"
 wpId: 320
 ---
 

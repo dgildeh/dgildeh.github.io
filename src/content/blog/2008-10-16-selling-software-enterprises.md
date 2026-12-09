@@ -5,15 +5,9 @@ updated: "2013-03-23T04:20:24+00:00"
 permalink: "/2008/10/16/selling-software-enterprises/"
 description: "Finally I’ve managed to find the time to put up my presentation from Barcamp London last month in the EBay offices in Richmond. It was a fantastic day, and I’m fortunate that my good friend Josh Lui from Minutebox was there to let me know it was happening last minute and get me on the…"
 image: "/imgs/blogs/selling-software-enterprises/barcamp5logo.jpg"
-categories:
-  - "blog"
-tags:
-  - "barcamp"
-  - "customer"
-  - "development"
-  - "enterprise"
-  - "presentation"
-  - "sales"
+categories: ["Enterprise & Cloud", "Startups"]
+tags: ["enterprise sales", "barcamp"]
+venue: "BarCamp London"
 wpId: 222
 ---
 

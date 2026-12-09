@@ -5,13 +5,8 @@ updated: "2013-04-01T02:58:20+01:00"
 permalink: "/2008/03/05/google-sites-not-sharepoint/"
 description: "When I visited Google.org 2 weeks ago in DC (blog here) I managed to get a sneak preview of their new offering, Google Sites, but was unable to blog about it as I’d signed a NDA when I went into the building. Now its been officially launched I am free to share my opinion on…"
 image: "/imgs/blogs/google-sites-not-sharepoint/google-sites-logo-large.jpg"
-categories:
-  - "blog"
-tags:
-  - "ECM"
-  - "google"
-  - "google sites"
-  - "SharePoint"
+categories: ["Enterprise & Cloud"]
+tags: ["google", "sharepoint", "ecm"]
 wpId: 86
 ---
 

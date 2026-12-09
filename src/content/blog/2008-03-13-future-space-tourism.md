@@ -5,12 +5,8 @@ updated: "2013-04-01T02:35:33+01:00"
 permalink: "/2008/03/13/future-space-tourism/"
 description: "This evening I went to the IET‘s main headquarters in London, Savoy Place, to listen to a presentation by Robert Lainé, Chieft Technical Officer for EADS Space (part of Astrium), as part of the IET’s Kevlin lecture series. The presentation was on EADS Space’s new launch vehicle designed for sub-orbital flights to 100km, designed specifically…"
 image: "/imgs/blogs/future-space-tourism/astrium_spaceplane.jpg"
-categories:
-  - "blog"
-tags:
-  - "IET"
-  - "space industry"
-  - "tech"
+categories: ["Tech & Gadgets"]
+tags: ["space", "iet"]
 wpId: 99
 ---
 

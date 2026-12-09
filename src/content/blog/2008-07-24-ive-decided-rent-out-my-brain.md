@@ -5,11 +5,8 @@ updated: "2013-03-21T17:49:30+00:00"
 permalink: "/2008/07/24/ive-decided-rent-out-my-brain/"
 description: "Yesterday I went to a free training workshop on “Market Research & Marketing”by KIS Training. I have to say it was excellent, lasted the whole day, which is amazing considering it was completely free! They hold the workshop once a month, along with two other free sessions on writing a business plan and how to…"
 image: "/imgs/blogs/ive-decided-rent-out-my-brain/homer-simpson-brain.jpg"
-categories:
-  - "blog"
-tags:
-  - "career"
-  - "consulting"
+categories: ["Life & Career"]
+tags: ["consulting"]
 wpId: 179
 ---
 

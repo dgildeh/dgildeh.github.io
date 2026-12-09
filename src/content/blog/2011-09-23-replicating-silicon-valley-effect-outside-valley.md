@@ -5,15 +5,8 @@ updated: "2013-04-01T00:30:37+01:00"
 permalink: "/2011/09/23/replicating-silicon-valley-effect-outside-valley/"
 description: "Last night I was talking with my business partner from SambaStream, Ale, about start-up communities. He went to a big start-up event in Rio (Brazil) for his new start-up Kioos and was complaining about all the ‘chaff’ there with a lot of wannabe entrepreneurs who really had little value to add to the community in…"
 image: "/imgs/blogs/replicating-silicon-valley-effect-outside-valley/goldengate.png"
-categories:
-  - "blog"
-tags:
-  - "brazil"
-  - "london"
-  - "opinion"
-  - "rio"
-  - "silicon valley"
-  - "start-up"
+categories: ["Startups"]
+tags: ["silicon valley", "london", "ecosystems"]
 wpId: 376
 ---
 

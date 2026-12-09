@@ -5,11 +5,8 @@ updated: "2016-08-08T18:51:10+01:00"
 permalink: "/2009/01/02/why-i-think-2009-going-be-good-year/"
 description: "Happy New Year! Welcome to 2009, the year the media would have you believe is going to be miserable for everyone. As for me, I feel extremely positive for the next year. I began it at Big Ben with my Uncle and Cousin on Westminster Bridge. Unfortunately because my cousin Tanya was sick, they came…"
 image: "/imgs/blogs/why-i-think-2009-going-be-good-year/fireworks2009.jpg"
-categories:
-  - "blog"
-tags:
-  - "opinion"
-  - "personal"
+categories: ["Life & Career"]
+tags: ["economics"]
 wpId: 274
 ---
 

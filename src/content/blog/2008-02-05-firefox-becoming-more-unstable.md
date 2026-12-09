@@ -1,17 +1,12 @@
 ---
-title: "Firefox becoming more unstable&#8230;"
+title: "Firefox becoming more unstable…"
 date: "2008-02-05T17:40:48+00:00"
 updated: "2013-03-21T16:06:34+00:00"
 permalink: "/2008/02/05/firefox-becoming-more-unstable/"
 description: "Now I know I’m not the first person to complain about this, I just did a quick Google search and it appears this problem is common. I have noticed that my very good and stable browser Firefox, running on Windows XP, has become less stable as new releases come out. What surprises me is that…"
 image: "/imgs/blogs/firefox-becoming-more-unstable/firefox_logo.jpg"
-categories:
-  - "blog"
-tags:
-  - "browsers"
-  - "firefox"
-  - "tech"
-  - "web"
+categories: ["Tech & Gadgets"]
+tags: ["browsers", "web"]
 wpId: 65
 ---
 

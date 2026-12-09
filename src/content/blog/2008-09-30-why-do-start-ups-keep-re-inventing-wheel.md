@@ -5,11 +5,8 @@ updated: "2013-04-01T02:19:51+01:00"
 permalink: "/2008/09/30/why-do-start-ups-keep-re-inventing-wheel/"
 description: "Recently I’ve met a number of start-ups who’ve spent lots of time and money building a custom solution for their new website or web application! Not everyone knows about web technology the way a Geek like me does, so hopefully I’ll catch you in time before you go to another developer offering you a custom…"
 image: "/imgs/blogs/why-do-start-ups-keep-re-inventing-wheel/reinventing_wheel_20824_1_1_5167.jpg"
-categories:
-  - "blog"
-tags:
-  - "advice"
-  - "start-up"
+categories: ["Startups"]
+tags: ["product"]
 wpId: 218
 ---
 

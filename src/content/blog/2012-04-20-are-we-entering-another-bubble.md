@@ -5,11 +5,8 @@ updated: "2013-03-24T19:19:23+00:00"
 permalink: "/2012/04/20/are-we-entering-another-bubble/"
 description: "With the recent acquisition of Instagram for a ridiculous $1bil. (and potentially worth up to $3bil. if FaceBook IPOs at $100bil. later this year for the share exchange they took) you can’t help wondering if this is the trigger before the boom, the same way Netscape was the trigger for the dot.com boom in the…"
 image: "/imgs/blogs/are-we-entering-another-bubble/big_bubbles_blossom.jpg"
-categories:
-  - "blog"
-tags:
-  - "investing"
-  - "start-up"
+categories: ["Startups"]
+tags: ["investing", "bubbles"]
 wpId: 403
 ---
 

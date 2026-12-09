@@ -5,13 +5,8 @@ updated: "2013-03-20T11:20:39+00:00"
 permalink: "/2007/07/01/smoking-ban-comes-force-today-and-includes-shisha/"
 description: "Following on from my previous blog on this issue, today the smoking ban came into force across the UK, and although this is a great thing, unfortunately Shisha was included in the ban as the petition didn’t get anywhere close the number of signatures it needed to get this issue raised (the final count is…"
 image: "/imgs/blogs/smoking-ban-comes-force-today-and-includes-shisha/shisha.jpg"
-categories:
-  - "blog"
-tags:
-  - "opinion"
-  - "shisha"
-  - "shisha ban"
-  - "UK"
+categories: ["Politics & Society"]
+tags: ["uk", "smoking ban"]
 wpId: 28
 ---
 

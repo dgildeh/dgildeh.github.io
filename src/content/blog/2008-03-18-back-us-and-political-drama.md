@@ -3,14 +3,10 @@ title: "Back in the US of A and the Political Drama!"
 date: "2008-03-18T20:42:12+00:00"
 updated: "2013-04-01T02:49:58+01:00"
 permalink: "/2008/03/18/back-us-and-political-drama/"
-description: "You know you’re back in the US when people don’t understand you saying “tomato” anymore&#8230; I got back yesterday to Baltimore after my week home in the UK and will be here for another 3 weeks. However I have noticed some disturbing developments in the US Democratic Primaries since I’ve been away. Its getting nasty!…"
+description: "You know you’re back in the US when people don’t understand you saying “tomato” anymore… I got back yesterday to Baltimore after my week home in the UK and will be here for another 3 weeks. However I have noticed some disturbing developments in the US Democratic Primaries since I’ve been away. Its getting nasty!…"
 image: "/imgs/blogs/back-us-and-political-drama/i341-m-american-flag-2a.jpg"
-categories:
-  - "blog"
-tags:
-  - "obama"
-  - "politics"
-  - "US"
+categories: ["Politics & Society"]
+tags: ["obama", "us politics"]
 wpId: 125
 ---
 

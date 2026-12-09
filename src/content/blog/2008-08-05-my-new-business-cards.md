@@ -5,10 +5,8 @@ updated: "2013-04-01T02:15:15+01:00"
 permalink: "/2008/08/05/my-new-business-cards/"
 description: "Today I just received my order of new business cards from VistaPrint. Now they weren’t as cheap as the ones they advertise on their site, because I added my own custom logo (my Southpark avatar that I use on this site) and you have to pay almost £6 just for the standard postage! So all…"
 image: "/imgs/blogs/my-new-business-cards/dgbusinesscard.png"
-categories:
-  - "blog"
-tags:
-  - "career"
+categories: ["Life & Career"]
+tags: ["sambastream"]
 wpId: 188
 ---
 

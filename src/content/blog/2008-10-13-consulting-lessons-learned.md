@@ -5,13 +5,8 @@ updated: "2013-04-01T02:21:27+01:00"
 permalink: "/2008/10/13/consulting-lessons-learned/"
 description: "Finally I’ve managed to find the time to complete my consulting website to support my freelancing business, and put it under the subdomain consulting.davidgildeh.com (you can also click ‘Consulting’ above to get to it.) No longer am I a freelance web developer without a website! Since I decided to rent out my brain, I’ve managed…"
 image: "/imgs/blogs/consulting-lessons-learned/corptraining.jpg"
-categories:
-  - "blog"
-tags:
-  - "advice"
-  - "business"
-  - "consulting"
-  - "start-up"
+categories: ["Startups"]
+tags: ["consulting"]
 wpId: 220
 ---
 
