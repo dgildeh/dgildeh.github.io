@@ -1,0 +1,37 @@
+---
+// Article header illustration (sunrise over towers) with drifting mist.
+---
+
+<svg class="hero-art" viewBox="0 0 1536 192" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <defs>
+          <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+            <stop offset=".45" stop-color="#ffd9bd" stop-opacity=".6"/>
+            <stop offset="1" stop-color="#ffc6a6" stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="mist" cx="50%" cy="50%" r="50%">
+            <stop offset="0" stop-color="#fff8f2" stop-opacity=".8"/>
+            <stop offset="1" stop-color="#fff8f2" stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="tw" cx="50%" cy="50%" r="50%">
+            <stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#ffd8b8" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <circle class="anim" cx="967" cy="54" r="70" fill="url(#sunGlow)">
+          <animate attributeName="r" values="62;78;62" dur="7s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values=".55;1;.55" dur="7s" repeatCount="indefinite"/>
+        </circle>
+        <image href="/imgs/site/hero-article.jpg" x="0" y="0" width="1536" height="192" preserveAspectRatio="none"/>
+        <g class="anim">
+          <ellipse cx="560" cy="150" rx="220" ry="26" fill="url(#mist)">
+            <animateTransform attributeName="transform" type="translate" values="-60 0; 80 -3; -60 0" dur="40s" repeatCount="indefinite"/>
+          </ellipse>
+          <ellipse cx="1300" cy="160" rx="200" ry="22" fill="url(#mist)">
+            <animateTransform attributeName="transform" type="translate" values="40 0; -70 2; 40 0" dur="52s" repeatCount="indefinite"/>
+          </ellipse>
+          <ellipse cx="1090" cy="165" rx="150" ry="16" fill="url(#mist)" opacity=".8">
+            <animateTransform attributeName="transform" type="translate" values="-30 0; 40 0; -30 0" dur="30s" repeatCount="indefinite"/>
+          </ellipse>
+          <circle cx="1115" cy="28" r="4" fill="url(#tw)"><animate attributeName="opacity" values="0;1;0" dur="5s" repeatCount="indefinite"/></circle>
+          <circle cx="893" cy="66" r="3" fill="url(#tw)"><animate attributeName="opacity" values="0;1;0" dur="6s" begin="-2.5s" repeatCount="indefinite"/></circle>
+        </g>
+      </svg>

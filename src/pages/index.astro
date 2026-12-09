@@ -1,12 +1,23 @@
 ---
 import Base from '../layouts/Base.astro';
-import Timeline from '../components/Timeline.astro';
+import HomeHeroArt from '../components/HomeHeroArt.astro';
+import FilterChips from '../components/FilterChips.astro';
+import Feed from '../components/Feed.astro';
 import { getPosts, SITE } from '../lib/site';
 
 const posts = await getPosts();
 const pages = Math.ceil(posts.length / SITE.postsPerPage);
 ---
 
-<Base>
-  <Timeline posts={posts.slice(0, SITE.postsPerPage)} nextUrl={pages > 1 ? '/page/2/' : undefined} />
+<Base header="frosted">
+  <section class="hero" aria-labelledby="hero-title">
+    <HomeHeroArt />
+    <div class="hero-content container">
+      <h1 class="hero-title" id="hero-title">{SITE.heroTitle.map((line, i) => <>{i > 0 && <br />}{line}</>)}</h1>
+      <p class="hero-tagline">{SITE.heroTagline}</p>
+      <span class="rule" aria-hidden="true"></span>
+    </div>
+  </section>
+  <FilterChips />
+  <Feed posts={posts.slice(0, SITE.postsPerPage)} nextUrl={pages > 1 ? '/page/2/' : undefined} eager />
 </Base>

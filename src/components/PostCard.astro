@@ -1,25 +1,26 @@
 ---
-import Ribbon from './Ribbon.astro';
-import { postDate, publicImageSize, type Post } from '../lib/site';
+import { imageFit, isTalk, postDate, publicImageSize, readTime, type Post } from '../lib/site';
 
 interface Props {
   post: Post;
-  /** Position in the chronological list; used to restore order on phones. */
-  order: number;
+  /** Position within its page, for the staggered fade-in. */
+  index?: number;
   eager?: boolean;
 }
 
-const { post, order, eager = false } = Astro.props;
-const { title, permalink, image, description } = post.data;
-const date = postDate(post);
+const { post, index = 0, eager = false } = Astro.props;
+const { title, permalink, image, description, venue } = post.data;
+const talk = isTalk(post);
 const size = image ? publicImageSize(image) : undefined;
+const fit = imageFit(image);
+// Talks are mostly an embedded video or deck, so a reading time would mislead.
+const meta = talk ? [venue, postDate(post).label] : [postDate(post).label, `${readTime(post)} min read`];
 ---
 
-<article class="post-card" style={`--order: ${order}`}>
-  <a href={permalink} tabindex="-1" aria-hidden="true"><Ribbon /></a>
-  {
-    image && (
-      <a href={permalink} class="image-frame" tabindex="-1" aria-hidden="true">
+<article class="card" style={`animation-delay:${(index % 6) * 45}ms`}>
+  <div class:list={['card__media', `fit-${fit}`]} style={fit === 'contain' && image ? `--bg-img:url("${image}")` : undefined}>
+    {
+      image && (
         <img
           src={image}
           alt=""
@@ -28,12 +29,27 @@ const size = image ? publicImageSize(image) : undefined;
           loading={eager ? 'eager' : 'lazy'}
           decoding="async"
         />
-      </a>
-    )
-  }
-  {description && <div class="excerpt"><p>{description}</p></div>}
-  <div class="post-details">
-    <h2><a href={permalink} rel="bookmark">{title}</a></h2>
-    <time datetime={date.iso}>{date.label}</time>
+      )
+    }
+  </div>
+  <div class="card__body">
+    <h2 class="card__title"><a href={permalink}>{title}</a></h2>
+    <p class="meta">
+      {
+        meta.map((m, i) => (
+          <>
+            {i > 0 && <span class="dot" aria-hidden="true" />}
+            <span>{m}</span>
+          </>
+        ))
+      }
+    </p>
+    {description && <p class="card__excerpt">{description}</p>}
+    <span class="card__cta">
+      {talk ? 'View talk' : 'Read article'}
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"
+        ><path d="M3 8h10M9 4l4 4-4 4"></path></svg
+      >
+    </span>
   </div>
 </article>

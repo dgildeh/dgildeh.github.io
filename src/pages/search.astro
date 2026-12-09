@@ -1,25 +1,29 @@
 ---
+// Full-page search (no-JS fallback target and shareable /search/?q=… links).
+// The header's search button opens the quicker ⌘K dialog instead.
 import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
 ---
 
 <Base title="Search">
-  <link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
-  <article class="content">
-    <header class="entry-header">
-      <h1 class="entry-title">Search</h1>
-    </header>
-    <div id="search"></div>
-    <noscript><p>Search needs JavaScript enabled.</p></noscript>
-  </article>
+  <PageHead crumbs={[{ label: 'Search' }]} />
+  <div class="article-layout container no-aside">
+    <article class="article-main">
+      <h1 class="article-title">Search</h1>
+      <link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
+      <div id="search" class="pagefind-wrap"></div>
+      <noscript><p>Search needs JavaScript enabled.</p></noscript>
+    </article>
+  </div>
   <script is:inline src="/pagefind/pagefind-ui.js"></script>
   <script is:inline>
     window.addEventListener('DOMContentLoaded', () => {
       if (!window.PagefindUI) {
         document.getElementById('search').textContent =
-          'Search index not found. Run `npm run build` to generate it.';
+          'Search index not found. Run `pnpm build` to generate it.';
         return;
       }
-      const ui = new PagefindUI({ element: '#search', showSubResults: true, showImages: false });
+      const ui = new PagefindUI({ element: '#search', showSubResults: true, showImages: true });
       const q = new URLSearchParams(location.search).get('q');
       if (q) ui.triggerSearch(q);
     });

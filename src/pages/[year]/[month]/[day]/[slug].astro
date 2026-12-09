@@ -1,68 +1,162 @@
 ---
 import { render } from 'astro:content';
 import Base from '../../../../layouts/Base.astro';
-import Sidebar from '../../../../components/Sidebar.astro';
-import { getPosts, postDate, SITE, tagSlug, type Post } from '../../../../lib/site';
+import PageHead from '../../../../components/PageHead.astro';
+import {
+  categorySlug,
+  getPosts,
+  isTalk,
+  postDate,
+  publicImageSize,
+  readTime,
+  relatedPosts,
+  SITE,
+  type Post,
+} from '../../../../lib/site';
 
 export async function getStaticPaths() {
   const posts = await getPosts();
-  return posts.map((post, i) => {
+  return posts.map((post) => {
     const [, year, month, day, slug] = post.data.permalink.split('/');
-    return {
-      params: { year, month, day, slug },
-      props: { post, newer: posts[i - 1], older: posts[i + 1] },
-    };
+    return { params: { year, month, day, slug }, props: { post, related: relatedPosts(posts, post) } };
   });
 }
 
 interface Props {
   post: Post;
-  newer?: Post;
-  older?: Post;
+  related: Post[];
 }
 
-const { post, newer, older } = Astro.props;
-const { Content } = await render(post);
+const { post, related } = Astro.props;
+const { Content, headings } = await render(post);
+const { title, description, image, venue, categories } = post.data;
 const date = postDate(post);
+const category = categories[0];
+const toc = headings.filter((h) => h.depth === 2);
+// Many migrated posts already open with their featured image; don't show it twice.
+const showHero = image && !(post.body ?? '').includes(image);
+const heroSize = showHero ? publicImageSize(image!) : undefined;
 ---
 
-<Base
-  title={post.data.title}
-  description={post.data.description}
-  image={post.data.image}
-  type="article"
-  publishedTime={post.data.date.toISOString()}
->
-  <div class="layout-sidebar">
-    <article class="content" data-pagefind-body>
-      <header class="entry-header">
-        <h1 class="entry-title">{post.data.title}</h1>
-        <div class="entry-meta">
-          <time datetime={date.iso} data-pagefind-meta="date">{date.label}</time><br />
-          By <a href="/about/">{SITE.author}</a>
+<Base title={title} description={description} image={image} type="article" publishedTime={post.data.date.toISOString()}>
+  <PageHead
+    crumbs={[
+      { label: 'Blog', href: '/' },
+      ...(category ? [{ label: category, href: `/category/${categorySlug(category)}/` }] : []),
+    ]}
+  />
+  <div class:list={['article-layout container', { 'no-aside': toc.length < 2 && related.length === 0 }]}>
+    <article class="article-main" data-pagefind-body>
+      <span hidden data-pagefind-meta={`kind:${isTalk(post) ? 'Talk' : 'Article'}`}></span>
+      {image && <span hidden data-pagefind-meta={`image:${image}`}></span>}
+      <h1 class="article-title" data-pagefind-meta="title">{title}</h1>
+      {venue && <p class="article-sub">Talk · {venue}</p>}
+      <div class="byline" data-pagefind-ignore>
+        <img class="avatar" src={SITE.avatarLarge} alt="" width="62" height="62" />
+        <div>
+          <a class="byline__name" href="/about/">{SITE.author}</a>
+          <p class="meta">
+            <time datetime={date.iso} data-pagefind-meta="date">{date.label}</time>
+            {
+              !venue && (
+                <>
+                  <span class="dot" aria-hidden="true" />
+                  <span>{readTime(post)} min read</span>
+                </>
+              )
+            }
+          </p>
         </div>
-      </header>
+      </div>
+      {
+        showHero && (
+          <figure class="article-hero">
+            <img src={image} alt="" width={heroSize?.width} height={heroSize?.height} />
+          </figure>
+        )
+      }
       <div class="prose">
         <Content />
       </div>
       {
-        post.data.tags.length > 0 && (
-          <footer class="entry-footer" data-pagefind-ignore>
-            <span class="tags">
-              {post.data.tags.map((t) => (
-                <a href={`/tag/${tagSlug(t)}/`} rel="tag">
-                  {t}
-                </a>
-              ))}
-            </span>
+        categories.length > 0 && (
+          <footer class="article-tags" data-pagefind-ignore>
+            {categories.map((c) => (
+              <a class="chip is-cat" href={`/category/${categorySlug(c)}/`}>
+                {c}
+              </a>
+            ))}
           </footer>
         )
       }
-      <nav class="post-nav" aria-label="Post" data-pagefind-ignore>
-        {older && <a class="prev" href={older.data.permalink}>&larr; {older.data.title}</a>}
-        {newer && <a class="next" href={newer.data.permalink}>{newer.data.title} &rarr;</a>}
-      </nav>
     </article>
-    <Sidebar />
+
+    {
+      (toc.length >= 2 || related.length > 0) && (
+        <>
+          <div class="article-divider" aria-hidden="true" />
+          <aside class="article-aside" data-pagefind-ignore>
+            <div class="aside-sticky">
+              {toc.length >= 2 && (
+                <>
+                  <h2 class="aside-title">In this article</h2>
+                  <ol class="toc" data-toc>
+                    {toc.map((h) => (
+                      <li>
+                        <a href={`#${h.slug}`}>{h.text}</a>
+                      </li>
+                    ))}
+                  </ol>
+                  {related.length > 0 && <div class="aside-sep" />}
+                </>
+              )}
+              {related.length > 0 && (
+                <>
+                  <h2 class="aside-title">Related</h2>
+                  <ul class="related">
+                    {related.map((r) => (
+                      <li>
+                        <a href={r.data.permalink}>
+                          {r.data.image ? <img src={r.data.image} alt="" loading="lazy" /> : <span class="ph" />}
+                          <div>
+                            <h3>{r.data.title}</h3>
+                            <p class="meta">
+                              {r.data.venue && (
+                                <>
+                                  <span>{r.data.venue}</span>
+                                  <span class="dot" />
+                                </>
+                              )}
+                              <span>{postDate(r).label}</span>
+                            </p>
+                          </div>
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </>
+              )}
+            </div>
+          </aside>
+        </>
+      )
+    }
   </div>
 </Base>
+
+<script>
+  // Highlight the TOC entry for the section being read.
+  const toc = document.querySelector('[data-toc]');
+  if (toc) {
+    const links = [...toc.querySelectorAll<HTMLAnchorElement>('a')];
+    const heads = links.map((a) => document.getElementById(decodeURIComponent(a.hash.slice(1)))).filter(Boolean) as HTMLElement[];
+    const spy = () => {
+      const y = innerHeight * 0.3;
+      let current = heads[0];
+      for (const h of heads) if (h.getBoundingClientRect().top <= y) current = h;
+      links.forEach((a) => a.classList.toggle('is-active', decodeURIComponent(a.hash.slice(1)) === current?.id));
+    };
+    addEventListener('scroll', spy, { passive: true });
+    spy();
+  }
+</script>

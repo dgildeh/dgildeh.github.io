@@ -1,7 +1,9 @@
 ---
 import '../styles/global.css';
-import { NAV, SITE } from '../lib/site';
-import { isExternal } from '../lib/external-links.mjs';
+import Header from '../components/Header.astro';
+import SearchModal from '../components/SearchModal.astro';
+import SocialLinks from '../components/SocialLinks.astro';
+import { SITE } from '../lib/site';
 
 interface Props {
   title?: string;
@@ -10,13 +12,14 @@ interface Props {
   /** 'article' for blog posts. */
   type?: 'website' | 'article';
   publishedTime?: string;
+  /** Header style: 'frosted' on the home page, 'overlay' over page art elsewhere. */
+  header?: 'frosted' | 'overlay';
 }
 
-const { title, description = SITE.tagline, image, type = 'website', publishedTime } = Astro.props;
-const pageTitle = title ? `${title} | ${SITE.title}` : `${SITE.title} | ${SITE.tagline.split('.')[0]}`;
+const { title, description = SITE.tagline, image, type = 'website', publishedTime, header = 'overlay' } = Astro.props;
+const pageTitle = title ? `${title} | ${SITE.title}` : `${SITE.title} | ${SITE.heroTitle.join(' ')}`;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const ogImage = image ? new URL(image, Astro.site).href : undefined;
-const path = Astro.url.pathname;
 ---
 
 <!doctype html>
@@ -27,7 +30,8 @@ const path = Astro.url.pathname;
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/jpeg" href={SITE.avatar} />
+    <meta name="theme-color" content="#faf2ea" />
     <link rel="alternate" type="application/rss+xml" title={SITE.title} href="/rss.xml" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <meta property="og:site_name" content={SITE.title} />
@@ -55,36 +59,17 @@ gtag('config', ${JSON.stringify(SITE.googleAnalyticsId)});`}
     }
   </head>
   <body>
-    <div class="body-content">
-      <header class="site-header">
-        <div class="branding">
-          <p class="site-title"><a href="/" title="Home">{SITE.title}</a></p>
-          <p class="tagline">{SITE.tagline}</p>
-        </div>
-        <nav class="site-nav" aria-label="Main">
-          <ul>
-            {
-              NAV.map((item) => (
-                <li>
-                  <a
-                    href={item.href}
-                    aria-current={item.href === path ? 'page' : undefined}
-                    {...(isExternal(item.href) ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
-                  >
-                    {item.label}
-                  </a>
-                </li>
-              ))
-            }
-          </ul>
-        </nav>
-      </header>
-      <main id="container">
-        <slot />
-      </main>
-    </div>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <Header variant={header} />
+    <main id="main">
+      <slot />
+    </main>
     <footer class="site-footer">
-      &copy; {new Date().getFullYear()} {SITE.author} · <a href="/rss.xml">RSS</a>
+      <div class="container">
+        <span>&copy; {new Date().getFullYear()} {SITE.author}</span>
+        <span class="footer-social"><SocialLinks /></span>
+      </div>
     </footer>
+    <SearchModal />
   </body>
 </html>

@@ -14,7 +14,10 @@ const blog = defineCollection({
     /** Featured image shown on the home page card. */
     image: z.string().optional(),
     categories: z.array(z.string()).default([]),
+    /** Finer-grained topics. Not shown on the site; used to rank related posts and in the RSS feed. */
     tags: z.array(z.string()).default([]),
+    /** Where a talk was given. Posts with a venue are listed under Talks. */
+    venue: z.string().optional(),
     draft: z.boolean().default(false),
     wpId: z.number().optional(),
   }),

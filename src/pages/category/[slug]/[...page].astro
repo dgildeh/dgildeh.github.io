@@ -1,0 +1,28 @@
+---
+// Category feeds: /category/observability/, /category/observability/2/, …
+// plus /category/talks/ for every post with a venue.
+import type { GetStaticPaths, Page } from 'astro';
+import Base from '../../../layouts/Base.astro';
+import PageHead from '../../../components/PageHead.astro';
+import FilterChips from '../../../components/FilterChips.astro';
+import Feed from '../../../components/Feed.astro';
+import { CATEGORIES, TALKS, categorySlug, getPosts, postsInCategory, SITE, type Post } from '../../../lib/site';
+
+export const getStaticPaths = (async ({ paginate }) => {
+  const posts = await getPosts();
+  const all = [TALKS, ...CATEGORIES.map((c) => ({ name: c.name, slug: categorySlug(c.name) }))];
+  return all.flatMap(({ name, slug }) => {
+    const inCat = postsInCategory(posts, slug);
+    return inCat.length ? paginate(inCat, { params: { slug }, props: { name }, pageSize: SITE.postsPerPage }) : [];
+  });
+}) satisfies GetStaticPaths;
+
+const { page, name } = Astro.props as { page: Page<Post>; name: string };
+const { slug } = Astro.params;
+---
+
+<Base title={page.currentPage > 1 ? `${name} – page ${page.currentPage}` : name} description={`${name}: articles and talks by ${SITE.author}.`}>
+  <PageHead crumbs={[{ label: 'Blog', href: '/' }, { label: name }]} />
+  <FilterChips active={slug} />
+  <Feed posts={page.data} nextUrl={page.url.next} prevUrl={page.url.prev} />
+</Base>

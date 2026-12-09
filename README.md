@@ -1,7 +1,7 @@
 # davidgildeh.com
 
 Personal blog of David Gildeh, built with [Astro](https://astro.build) and hosted on GitHub Pages.
-Migrated from WordPress.com in October 2026. The design recreates the WordPress "Avid" theme.
+Migrated from WordPress.com in October 2026.
 
 ## Development
 
@@ -25,8 +25,9 @@ date: "2026-10-14T09:00:00-07:00"
 permalink: "/2026/10/14/my-new-post/"
 description: "One or two sentences shown on the home page card and in search results."
 image: "/imgs/blogs/my-new-post/cover.jpg"   # featured image for the home page card
-tags:
-  - "technology"
+categories: ["Observability"]                 # one or two names from CATEGORIES in src/lib/site.ts
+tags: ["opentelemetry", "python"]             # specific topics, lowercase (used for related posts and RSS)
+venue: "Monitorama 2026"                      # talks only: makes it a Talk, listed under Talks
 draft: false
 ---
 
@@ -36,6 +37,7 @@ Post body in Markdown…
 - `permalink` sets the URL and must look like `/YYYY/MM/DD/slug/`. This keeps the WordPress URL format.
 - Put the post's images in `public/imgs/blogs/<slug>/` (the slug from the permalink) and reference them as `/imgs/blogs/<slug>/file.jpg`.
 - Embed a video with `<div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/ID" title="…" allowfullscreen></iframe></div>`.
+- Social links, navigation, categories and the home page hero text are all configured in `src/lib/site.ts`.
 - To float a small image beside the text, use `<img src="…" class="alignleft" width="150" />` (or `alignright`).
 
 ## Layout
@@ -46,10 +48,13 @@ Post body in Markdown…
 | `src/content/pages/about.md` | About page |
 | `public/imgs/blogs/<slug>/` | Images for each post, one folder per post slug |
 | `public/imgs/pages/about/` | Images for the About page |
-| `src/styles/global.css` | All styling (Avid theme recreation) |
+| `src/lib/site.ts` | Site config: title, hero text, nav, social links, categories |
+| `src/styles/global.css` | All styling |
+| `src/components/` | Header (sticky), search dialog, filter chips, feed with infinite scroll, cards, page art |
+| `public/imgs/site/` | Hero art and profile photos |
 | `src/pages/[year]/[month]/[day]/[slug].astro` | Post template |
-| `src/pages/index.astro`, `page/[page].astro` | Home page timeline and `/page/N/` pagination |
-| `src/pages/tag/[tag].astro` | Tag archives |
+| `src/pages/index.astro`, `page/[page].astro` | Home page feed and `/page/N/` pagination |
+| `src/pages/category/[slug]/[...page].astro` | Category feeds, e.g. `/category/observability/`, plus `/category/talks/` |
 | `src/pages/search.astro` | Static search ([Pagefind](https://pagefind.app)) |
 | `src/pages/rss.xml.ts` | RSS feed at `/rss.xml` |
 

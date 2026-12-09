@@ -1,0 +1,92 @@
+---
+import PostCard from './PostCard.astro';
+import type { Post } from '../lib/site';
+
+interface Props {
+  posts: Post[];
+  prevUrl?: string;
+  nextUrl?: string;
+  /** Load the first few images eagerly (above the fold). */
+  eager?: boolean;
+}
+
+const { posts, prevUrl, nextUrl, eager = false } = Astro.props;
+---
+
+<section class="posts container" aria-label="Articles and talks">
+  <div class="post-grid" data-feed data-next={nextUrl}>
+    {posts.map((post, i) => <PostCard post={post} index={i} eager={eager && i < 3} />)}
+  </div>
+  <div class="feed-status" data-feed-status aria-live="polite">
+    {!nextUrl && posts.length > 0 && <span class="end-mark">You’ve reached the end</span>}
+  </div>
+  {
+    (prevUrl || nextUrl) && (
+      <nav class="pagination" aria-label="Pages" data-pagination>
+        {prevUrl ? <a href={prevUrl}>&larr; Newer posts</a> : <span />}
+        {nextUrl ? <a href={nextUrl}>Older posts &rarr;</a> : <span />}
+      </nav>
+    )
+  }
+</section>
+
+<script>
+  // Infinite scroll: when the reader nears the end of the grid, fetch the next
+  // page (/page/N/ or /category/x/N/) and append its cards. Without JS the
+  // pagination links still work.
+  const feed = document.querySelector<HTMLElement>('[data-feed]');
+  const status = document.querySelector<HTMLElement>('[data-feed-status]');
+  const pagination = document.querySelector<HTMLElement>('[data-pagination]');
+
+  if (feed && status && feed.dataset.next && 'IntersectionObserver' in window) {
+    let loading = false;
+    let visible = false;
+    if (pagination) pagination.hidden = true;
+
+    const skeleton = `<div class="card is-skeleton" aria-hidden="true"><div class="card__media"></div><div class="card__body"><div class="sk h"></div><div class="sk" style="width:55%"></div><div class="sk"></div><div class="sk" style="width:70%"></div></div></div>`;
+
+    const loadMore = async () => {
+      const next = feed.dataset.next;
+      if (!next || loading) return;
+      loading = true;
+      feed.insertAdjacentHTML('beforeend', skeleton.repeat(3));
+      try {
+        const res = await fetch(next);
+        if (!res.ok) throw new Error(String(res.status));
+        const doc = new DOMParser().parseFromString(await res.text(), 'text/html');
+        const nextFeed = doc.querySelector<HTMLElement>('[data-feed]');
+        if (!nextFeed) throw new Error('No posts found');
+        feed.querySelectorAll('.is-skeleton').forEach((s) => s.remove());
+        feed.append(...nextFeed.querySelectorAll('.card'));
+        if (nextFeed.dataset.next) {
+          feed.dataset.next = nextFeed.dataset.next;
+        } else {
+          delete feed.dataset.next;
+          observer.disconnect();
+          status.innerHTML = '<span class="end-mark">You’ve reached the end</span>';
+        }
+      } catch {
+        // Fall back to a normal link so readers are never stuck.
+        feed.querySelectorAll('.is-skeleton').forEach((s) => s.remove());
+        status.innerHTML = `<a class="load-more" href="${next}">Load older posts</a>`;
+        if (pagination) pagination.hidden = false;
+        observer.disconnect();
+      } finally {
+        loading = false;
+      }
+      // Tall screens: keep filling while the status line is still in view.
+      requestAnimationFrame(() => {
+        if (feed.dataset.next && visible) loadMore();
+      });
+    };
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        visible = entry.isIntersecting;
+        if (visible) loadMore();
+      },
+      { rootMargin: '0px 0px 800px 0px' },
+    );
+    observer.observe(status);
+  }
+</script>

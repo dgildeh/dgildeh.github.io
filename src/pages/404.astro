@@ -1,16 +1,16 @@
 ---
 import Base from '../layouts/Base.astro';
-import SearchBox from '../components/SearchBox.astro';
+import PageHead from '../components/PageHead.astro';
 ---
 
 <Base title="Page not found">
-  <article class="content">
-    <header class="entry-header">
-      <h1 class="entry-title">Page not found</h1>
-    </header>
-    <div class="prose">
-      <p>Sorry, that page doesn’t exist. Try searching, or head back to the <a href="/">home page</a>.</p>
-      <SearchBox />
-    </div>
-  </article>
+  <PageHead />
+  <div class="article-layout container no-aside">
+    <article class="article-main">
+      <h1 class="article-title">Page not found</h1>
+      <div class="prose">
+        <p>Sorry, that page doesn’t exist. Try <button class="text-btn" type="button" data-search-open>searching</button>, or head back to the <a href="/">blog</a>.</p>
+      </div>
+    </article>
+  </div>
 </Base>

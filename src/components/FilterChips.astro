@@ -1,0 +1,59 @@
+---
+// Category filter chips. Each chip links to a real page (/category/<slug>/),
+// so filtering works without JavaScript and every filter has a shareable URL.
+import { CATEGORIES, TALKS, categorySlug, getPosts, postsInCategory } from '../lib/site';
+
+interface Props {
+  /** Slug of the current category, or undefined for All. */
+  active?: string;
+}
+const { active } = Astro.props;
+const posts = await getPosts();
+const withPosts = CATEGORIES.filter((c) => postsInCategory(posts, categorySlug(c.name)).length > 0);
+const primary = withPosts.filter((c) => c.primary);
+const more = [{ name: TALKS.name, slug: TALKS.slug }, ...withPosts.filter((c) => !c.primary).map((c) => ({ name: c.name, slug: categorySlug(c.name) }))];
+const moreActive = more.some((c) => c.slug === active);
+const href = (slug: string) => `/category/${slug}/`;
+---
+
+<nav class="filters container" aria-label="Filter posts by category">
+  <div class="chips">
+    <a class="chip" href="/" aria-current={!active ? 'page' : undefined}>All</a>
+    {
+      primary.map((c) => {
+        const slug = categorySlug(c.name);
+        return (
+          <a class="chip" href={href(slug)} aria-current={slug === active ? 'page' : undefined}>
+            {c.name}
+          </a>
+        );
+      })
+    }
+    <details class="chip-more">
+      <summary class="chip" aria-current={moreActive ? 'page' : undefined}>
+        {moreActive ? more.find((c) => c.slug === active)!.name : 'More'}
+        <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"
+          ><path d="m3 4.5 3 3 3-3"></path></svg
+        >
+      </summary>
+      <div class="chip-menu">
+        {
+          more.map((c) => (
+            <a href={href(c.slug)} aria-current={c.slug === active ? 'page' : undefined}>
+              {c.name}
+            </a>
+          ))
+        }
+      </div>
+    </details>
+  </div>
+</nav>
+
+<script>
+  // Close the "More" menu when clicking elsewhere.
+  document.addEventListener('click', (e) => {
+    document.querySelectorAll<HTMLDetailsElement>('.chip-more[open]').forEach((d) => {
+      if (!d.contains(e.target as Node)) d.open = false;
+    });
+  });
+</script>
