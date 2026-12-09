@@ -75,9 +75,15 @@ body.no-scroll { overflow: hidden; }
   height: var(--nav-h);
   transition: background-color .25s, box-shadow .25s;
 }
+/* The strip's bottom-left corner holds the tip of the hero's olive branch.
+   Below 1200px the hero art is cropped from the left and the branch is gone,
+   so anchor the strip to the right (at its natural shape) to hide the leaf. */
 .site-header.is-frosted {
-  background: #e9d6e2 url("/imgs/site/nav-strip.jpg") center / 100% 100% no-repeat;
+  background: #e9d6e2 url("/imgs/site/nav-strip.jpg") right center / auto 100% no-repeat;
   box-shadow: inset 0 -1px 0 rgba(255, 255, 255, .45);
+}
+@media (min-width: 1200px) {
+  .site-header.is-frosted { background-position: center; background-size: 100% 100%; }
 }
 .site-header.is-overlay.is-scrolled,
 .site-header.is-frosted.is-scrolled {
